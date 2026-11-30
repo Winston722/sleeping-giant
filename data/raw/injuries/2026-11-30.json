@@ -1349,6 +1349,23 @@
    "fantasy_positions": [
     "WR"
    ],
+   "full_name": "Malachi Corley",
+   "gsis_id": null,
+   "injury_body_part": "Thigh",
+   "injury_notes": null,
+   "injury_start_date": null,
+   "injury_status": "Questionable",
+   "player_id": "11617",
+   "position": "WR",
+   "practice_description": null,
+   "practice_participation": null,
+   "status": "Active",
+   "team": "CLE"
+  },
+  {
+   "fantasy_positions": [
+    "WR"
+   ],
    "full_name": "Jalen McMillan",
    "gsis_id": null,
    "injury_body_part": "Knee - PCL",
@@ -5361,6 +5378,23 @@
   },
   {
    "fantasy_positions": [
+    "DB"
+   ],
+   "full_name": "Jermod McCoy",
+   "gsis_id": null,
+   "injury_body_part": "Knee",
+   "injury_notes": null,
+   "injury_start_date": null,
+   "injury_status": "Questionable",
+   "player_id": "13368",
+   "position": "DB",
+   "practice_description": null,
+   "practice_participation": null,
+   "status": "Active",
+   "team": "LV"
+  },
+  {
+   "fantasy_positions": [
     "DL"
    ],
    "full_name": "Caden Curry",
@@ -7957,6 +7991,23 @@
   },
   {
    "fantasy_positions": [
+    "QB"
+   ],
+   "full_name": "Deshaun Watson",
+   "gsis_id": "00-0033537",
+   "injury_body_part": "Undisclosed",
+   "injury_notes": null,
+   "injury_start_date": null,
+   "injury_status": "Questionable",
+   "player_id": "4017",
+   "position": "QB",
+   "practice_description": null,
+   "practice_participation": null,
+   "status": "Active",
+   "team": "CLE"
+  },
+  {
+   "fantasy_positions": [
     "RB"
    ],
    "full_name": "Joe Mixon",
@@ -8640,6 +8691,23 @@
    "practice_participation": null,
    "status": "Active",
    "team": null
+  },
+  {
+   "fantasy_positions": [
+    "TE"
+   ],
+   "full_name": "Ian Thomas",
+   "gsis_id": "00-0034365",
+   "injury_body_part": "Ankle",
+   "injury_notes": null,
+   "injury_start_date": null,
+   "injury_status": "Questionable",
+   "player_id": "4995",
+   "position": "TE",
+   "practice_description": null,
+   "practice_participation": null,
+   "status": "Active",
+   "team": "LV"
   },
   {
    "fantasy_positions": [
@@ -9798,6 +9866,23 @@
    "practice_participation": null,
    "status": "Active",
    "team": "CIN"
+  },
+  {
+   "fantasy_positions": [
+    "WR"
+   ],
+   "full_name": "Deebo Samuel Sr.",
+   "gsis_id": " 00-0035719",
+   "injury_body_part": "Shoulder",
+   "injury_notes": null,
+   "injury_start_date": null,
+   "injury_status": "Questionable",
+   "player_id": "5872",
+   "position": "WR",
+   "practice_description": null,
+   "practice_participation": null,
+   "status": "Active",
+   "team": "SF"
   },
   {
    "fantasy_positions": [
