@@ -3302,6 +3302,23 @@
    "fantasy_positions": [
     "DL"
    ],
+   "full_name": "Derrick Harmon",
+   "gsis_id": null,
+   "injury_body_part": "Foot",
+   "injury_notes": null,
+   "injury_start_date": null,
+   "injury_status": "Out",
+   "player_id": "12561",
+   "position": "DL",
+   "practice_description": null,
+   "practice_participation": null,
+   "status": "Active",
+   "team": "PIT"
+  },
+  {
+   "fantasy_positions": [
+    "DL"
+   ],
    "full_name": "Nic Scourton",
    "gsis_id": null,
    "injury_body_part": "Knee - ACL",
