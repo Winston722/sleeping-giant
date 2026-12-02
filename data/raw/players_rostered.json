@@ -275,6 +275,22 @@
     "team": "PIT",
     "years_exp": 3
   },
+  "11557": {
+    "age": 26,
+    "birth_date": "2000-03-06",
+    "fantasy_positions": [
+      "QB"
+    ],
+    "first_name": "Joe",
+    "full_name": "Joe Milton",
+    "gsis_id": null,
+    "last_name": "Milton",
+    "player_id": "11557",
+    "position": "QB",
+    "status": "Active",
+    "team": "PHI",
+    "years_exp": 2
+  },
   "11559": {
     "age": 26,
     "birth_date": "2000-05-08",
@@ -337,22 +353,6 @@
     "position": "QB",
     "status": "Active",
     "team": "NE",
-    "years_exp": 2
-  },
-  "11565": {
-    "age": 23,
-    "birth_date": "2003-01-20",
-    "fantasy_positions": [
-      "QB"
-    ],
-    "first_name": "J.J.",
-    "full_name": "J.J. McCarthy",
-    "gsis_id": null,
-    "last_name": "McCarthy",
-    "player_id": "11565",
-    "position": "QB",
-    "status": "Active",
-    "team": "NYG",
     "years_exp": 2
   },
   "11566": {
@@ -463,7 +463,7 @@
     "last_name": "Washington",
     "player_id": "11610",
     "position": "WR",
-    "status": "Active",
+    "status": "Inactive",
     "team": "MIA",
     "years_exp": 2
   },
@@ -1141,7 +1141,7 @@
     "years_exp": 1
   },
   "12527": {
-    "age": 22,
+    "age": 23,
     "birth_date": "2003-12-02",
     "fantasy_positions": [
       "RB"
@@ -1249,7 +1249,7 @@
     "last_name": "Shough",
     "player_id": "12545",
     "position": "QB",
-    "status": "Active",
+    "status": "Inactive",
     "team": "NO",
     "years_exp": 1
   },
@@ -1481,7 +1481,7 @@
     "years_exp": 0
   },
   "13274": {
-    "age": 22,
+    "age": 23,
     "birth_date": "2003-12-02",
     "fantasy_positions": [
       "WR"
@@ -1830,6 +1830,22 @@
     "position": "WR",
     "status": "Active",
     "team": "ATL",
+    "years_exp": 0
+  },
+  "13322": {
+    "age": 23,
+    "birth_date": "2003-09-06",
+    "fantasy_positions": [
+      "TE"
+    ],
+    "first_name": "Sam",
+    "full_name": "Sam Roush",
+    "gsis_id": null,
+    "last_name": "Roush",
+    "player_id": "13322",
+    "position": "TE",
+    "status": "Active",
+    "team": "CHI",
     "years_exp": 0
   },
   "13330": {
@@ -4053,6 +4069,22 @@
     "status": "Active",
     "team": "NYJ",
     "years_exp": 5
+  },
+  "8110": {
+    "age": 27,
+    "birth_date": "1999-01-18",
+    "fantasy_positions": [
+      "TE"
+    ],
+    "first_name": "Jake",
+    "full_name": "Jake Ferguson",
+    "gsis_id": null,
+    "last_name": "Ferguson",
+    "player_id": "8110",
+    "position": "TE",
+    "status": "Active",
+    "team": "DAL",
+    "years_exp": 4
   },
   "8112": {
     "age": 25,

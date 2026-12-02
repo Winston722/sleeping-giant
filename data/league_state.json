@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-02",
   "id_type": "sleeper",
   "num_teams": 8,
   "rostered_player_ids": [
@@ -20,11 +20,11 @@
     "10917",
     "10927",
     "10940",
+    "11557",
     "11559",
     "11560",
     "11563",
     "11564",
-    "11565",
     "11566",
     "11576",
     "11583",
@@ -117,6 +117,7 @@
     "13317",
     "13319",
     "13320",
+    "13322",
     "13330",
     "13337",
     "13340",
@@ -255,6 +256,7 @@
     "7672",
     "7726",
     "7841",
+    "8110",
     "8112",
     "8126",
     "8130",
@@ -412,6 +414,12 @@
       "position": "LB"
     },
     {
+      "id": "11557",
+      "gsis_id": null,
+      "name": "Joe Milton",
+      "position": "QB"
+    },
+    {
       "id": "11559",
       "gsis_id": null,
       "name": "Michael Penix Jr.",
@@ -433,12 +441,6 @@
       "id": "11564",
       "gsis_id": null,
       "name": "Drake Maye",
-      "position": "QB"
-    },
-    {
-      "id": "11565",
-      "gsis_id": null,
-      "name": "J.J. McCarthy",
       "position": "QB"
     },
     {
@@ -992,6 +994,12 @@
       "gsis_id": null,
       "name": "Zachariah Branch",
       "position": "WR"
+    },
+    {
+      "id": "13322",
+      "gsis_id": null,
+      "name": "Sam Roush",
+      "position": "TE"
     },
     {
       "id": "13330",
@@ -1820,6 +1828,12 @@
       "gsis_id": null,
       "name": "Jamien Sherwood",
       "position": "LB"
+    },
+    {
+      "id": "8110",
+      "gsis_id": null,
+      "name": "Jake Ferguson",
+      "position": "TE"
     },
     {
       "id": "8112",
