@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "id_type": "sleeper",
   "num_teams": 8,
   "rostered_player_ids": [
@@ -92,6 +92,7 @@
     "12605",
     "12617",
     "12622",
+    "12646",
     "13269",
     "13272",
     "13274",
@@ -843,6 +844,12 @@
       "gsis_id": null,
       "name": "Nohl Williams",
       "position": "CB"
+    },
+    {
+      "id": "12646",
+      "gsis_id": null,
+      "name": "Barrett Carter",
+      "position": "LB"
     },
     {
       "id": "13269",

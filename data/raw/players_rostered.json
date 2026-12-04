@@ -1249,7 +1249,7 @@
     "last_name": "Shough",
     "player_id": "12545",
     "position": "QB",
-    "status": "Inactive",
+    "status": "Active",
     "team": "NO",
     "years_exp": 1
   },
@@ -1430,6 +1430,22 @@
     "position": "CB",
     "status": "Active",
     "team": "KC",
+    "years_exp": 1
+  },
+  "12646": {
+    "age": 24,
+    "birth_date": "2002-10-23",
+    "fantasy_positions": [
+      "LB"
+    ],
+    "first_name": "Barrett",
+    "full_name": "Barrett Carter",
+    "gsis_id": null,
+    "last_name": "Carter",
+    "player_id": "12646",
+    "position": "LB",
+    "status": "Active",
+    "team": "CIN",
     "years_exp": 1
   },
   "13269": {
