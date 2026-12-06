@@ -896,7 +896,7 @@
     "last_name": "Harvey",
     "player_id": "12489",
     "position": "RB",
-    "status": "Inactive",
+    "status": "Active",
     "team": "DEN",
     "years_exp": 1
   },
@@ -1432,6 +1432,22 @@
     "team": "KC",
     "years_exp": 1
   },
+  "12646": {
+    "age": 24,
+    "birth_date": "2002-10-23",
+    "fantasy_positions": [
+      "LB"
+    ],
+    "first_name": "Barrett",
+    "full_name": "Barrett Carter",
+    "gsis_id": null,
+    "last_name": "Carter",
+    "player_id": "12646",
+    "position": "LB",
+    "status": "Active",
+    "team": "CIN",
+    "years_exp": 1
+  },
   "13269": {
     "age": 23,
     "birth_date": "2003-10-01",
@@ -1915,7 +1931,7 @@
     "years_exp": 0
   },
   "13346": {
-    "age": 22,
+    "age": 23,
     "birth_date": "2003-12-06",
     "fantasy_positions": [
       "WR"
@@ -2414,7 +2430,7 @@
     "years_exp": 0
   },
   "13458": {
-    "age": 23,
+    "age": 24,
     "birth_date": "2002-12-06",
     "fantasy_positions": [
       "DL"
@@ -2784,7 +2800,7 @@
     "years_exp": 9
   },
   "4135": {
-    "age": 31,
+    "age": 32,
     "birth_date": "1994-12-05",
     "fantasy_positions": [
       "DL"
@@ -3379,7 +3395,7 @@
     "years_exp": 7
   },
   "6118": {
-    "age": 28,
+    "age": 29,
     "birth_date": "1997-12-05",
     "fantasy_positions": [
       "DL"
