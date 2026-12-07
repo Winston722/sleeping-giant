@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-06",
+  "as_of": "2026-12-07",
   "id_type": "sleeper",
   "num_teams": 8,
   "rostered_player_ids": [
@@ -216,6 +216,7 @@
     "5991",
     "6118",
     "6125",
+    "6130",
     "6141",
     "6183",
     "6217",
@@ -236,7 +237,6 @@
     "6911",
     "6949",
     "7021",
-    "7136",
     "7523",
     "7525",
     "7526",
@@ -1590,6 +1590,12 @@
       "position": "DT"
     },
     {
+      "id": "6130",
+      "gsis_id": " 00-0035250",
+      "name": "Devin Singletary",
+      "position": "RB"
+    },
+    {
       "id": "6141",
       "gsis_id": " 00-0035262",
       "name": "Drue Tranquill",
@@ -1708,12 +1714,6 @@
       "gsis_id": null,
       "name": "Rico Dowdle",
       "position": "RB"
-    },
-    {
-      "id": "7136",
-      "gsis_id": null,
-      "name": "Kam Curl",
-      "position": "DB"
     },
     {
       "id": "7523",
@@ -2148,5 +2148,5 @@
       "position": "WR"
     }
   ],
-  "_gsis_resolved": 64
+  "_gsis_resolved": 65
 }
