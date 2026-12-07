@@ -690,10 +690,10 @@
    ],
    "full_name": "Ethan Evans",
    "gsis_id": null,
-   "injury_body_part": "Knee",
-   "injury_notes": null,
+   "injury_body_part": "Kneecap",
+   "injury_notes": "Dislocated",
    "injury_start_date": null,
-   "injury_status": "Questionable",
+   "injury_status": "Out",
    "player_id": "11051",
    "position": "P",
    "practice_description": null,
@@ -2602,6 +2602,23 @@
    "practice_participation": null,
    "status": "Active",
    "team": null
+  },
+  {
+   "fantasy_positions": [
+    "LB"
+   ],
+   "full_name": "Omar Speights",
+   "gsis_id": null,
+   "injury_body_part": "Knee - MCL",
+   "injury_notes": "Sprain",
+   "injury_start_date": null,
+   "injury_status": "Doubtful",
+   "player_id": "12140",
+   "position": "LB",
+   "practice_description": null,
+   "practice_participation": null,
+   "status": "Active",
+   "team": "LAR"
   },
   {
    "fantasy_positions": [
@@ -9514,23 +9531,6 @@
   },
   {
    "fantasy_positions": [
-    "OL"
-   ],
-   "full_name": "Ian Park",
-   "gsis_id": null,
-   "injury_body_part": "Coach's Decision",
-   "injury_notes": null,
-   "injury_start_date": null,
-   "injury_status": "Out",
-   "player_id": "5652",
-   "position": "G",
-   "practice_description": null,
-   "practice_participation": null,
-   "status": "Inactive",
-   "team": null
-  },
-  {
-   "fantasy_positions": [
     "DB"
    ],
    "full_name": "Antwuan Davis",
@@ -13035,6 +13035,23 @@
    "practice_participation": null,
    "status": "Active",
    "team": null
+  },
+  {
+   "fantasy_positions": [
+    "RB"
+   ],
+   "full_name": "Kyren Williams",
+   "gsis_id": null,
+   "injury_body_part": "Toe",
+   "injury_notes": null,
+   "injury_start_date": null,
+   "injury_status": "Questionable",
+   "player_id": "8150",
+   "position": "RB",
+   "practice_description": null,
+   "practice_participation": null,
+   "status": "Active",
+   "team": "LAR"
   },
   {
    "fantasy_positions": [
