@@ -15,22 +15,6 @@
     "team": "LV",
     "years_exp": 3
   },
-  "10219": {
-    "age": 27,
-    "birth_date": "1999-09-26",
-    "fantasy_positions": [
-      "RB"
-    ],
-    "first_name": "Chris",
-    "full_name": "Chris Rodriguez Jr.",
-    "gsis_id": null,
-    "last_name": "Rodriguez Jr.",
-    "player_id": "10219",
-    "position": "RB",
-    "status": "Active",
-    "team": "JAX",
-    "years_exp": 3
-  },
   "10222": {
     "age": 26,
     "birth_date": "2000-04-28",
@@ -643,6 +627,23 @@
     "team": "MIN",
     "years_exp": 14
   },
+  "11663": {
+    "age": 23,
+    "birth_date": "2003-01-02",
+    "fantasy_positions": [
+      "DL",
+      "LB"
+    ],
+    "first_name": "Chop",
+    "full_name": "Chop Robinson",
+    "gsis_id": null,
+    "last_name": "Robinson",
+    "player_id": "11663",
+    "position": "DE",
+    "status": "Active",
+    "team": "MIA",
+    "years_exp": 2
+  },
   "11667": {
     "age": 23,
     "birth_date": "2003-02-02",
@@ -756,6 +757,22 @@
     "team": "PIT",
     "years_exp": 2
   },
+  "11729": {
+    "age": 25,
+    "birth_date": "2001-07-30",
+    "fantasy_positions": [
+      "RB"
+    ],
+    "first_name": "Sione",
+    "full_name": "Sione Vaki",
+    "gsis_id": null,
+    "last_name": "Vaki",
+    "player_id": "11729",
+    "position": "RB",
+    "status": "Active",
+    "team": "DET",
+    "years_exp": 2
+  },
   "11739": {
     "age": 25,
     "birth_date": "2001-07-28",
@@ -850,22 +867,6 @@
     "position": "RB",
     "status": "Active",
     "team": "NYG",
-    "years_exp": 1
-  },
-  "12483": {
-    "age": 23,
-    "birth_date": "2002-12-18",
-    "fantasy_positions": [
-      "WR"
-    ],
-    "first_name": "Jack",
-    "full_name": "Jack Bech",
-    "gsis_id": null,
-    "last_name": "Bech",
-    "player_id": "12483",
-    "position": "WR",
-    "status": "Active",
-    "team": "LV",
     "years_exp": 1
   },
   "12487": {
@@ -1124,6 +1125,22 @@
     "team": "TEN",
     "years_exp": 1
   },
+  "12524": {
+    "age": 24,
+    "birth_date": "2002-02-07",
+    "fantasy_positions": [
+      "QB"
+    ],
+    "first_name": "Shedeur",
+    "full_name": "Shedeur Sanders",
+    "gsis_id": null,
+    "last_name": "Sanders",
+    "player_id": "12524",
+    "position": "QB",
+    "status": "Active",
+    "team": "CLE",
+    "years_exp": 1
+  },
   "12526": {
     "age": 23,
     "birth_date": "2003-04-05",
@@ -1348,7 +1365,7 @@
     "last_name": "Schwesinger",
     "player_id": "12578",
     "position": "LB",
-    "status": "Active",
+    "status": "Inactive",
     "team": "CLE",
     "years_exp": 1
   },
@@ -1830,22 +1847,6 @@
     "position": "WR",
     "status": "Active",
     "team": "ATL",
-    "years_exp": 0
-  },
-  "13322": {
-    "age": 23,
-    "birth_date": "2003-09-06",
-    "fantasy_positions": [
-      "TE"
-    ],
-    "first_name": "Sam",
-    "full_name": "Sam Roush",
-    "gsis_id": null,
-    "last_name": "Roush",
-    "player_id": "13322",
-    "position": "TE",
-    "status": "Active",
-    "team": "CHI",
     "years_exp": 0
   },
   "13330": {
@@ -2991,6 +2992,22 @@
     "team": "BUF",
     "years_exp": 8
   },
+  "5001": {
+    "age": 30,
+    "birth_date": "1996-07-11",
+    "fantasy_positions": [
+      "TE"
+    ],
+    "first_name": "Dalton",
+    "full_name": "Dalton Schultz",
+    "gsis_id": "00-0034383",
+    "last_name": "Schultz",
+    "player_id": "5001",
+    "position": "TE",
+    "status": "Active",
+    "team": "HOU",
+    "years_exp": 8
+  },
   "5012": {
     "age": 31,
     "birth_date": "1995-09-06",
@@ -3471,7 +3488,7 @@
     "last_name": "Van Ginkel",
     "player_id": "6183",
     "position": "LB",
-    "status": "Active",
+    "status": "Inactive",
     "team": "MIN",
     "years_exp": 7
   },
@@ -3489,22 +3506,6 @@
     "position": "LB",
     "status": "Active",
     "team": "MIN",
-    "years_exp": 7
-  },
-  "6302": {
-    "age": 31,
-    "birth_date": "1995-07-10",
-    "fantasy_positions": [
-      "LB"
-    ],
-    "first_name": "Kaden",
-    "full_name": "Kaden Elliss",
-    "gsis_id": " 00-0035316",
-    "last_name": "Elliss",
-    "player_id": "6302",
-    "position": "LB",
-    "status": "Active",
-    "team": "NO",
     "years_exp": 7
   },
   "6770": {
