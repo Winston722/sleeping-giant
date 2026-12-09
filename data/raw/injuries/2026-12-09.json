@@ -997,12 +997,12 @@
    "injury_body_part": "Shoulder",
    "injury_notes": null,
    "injury_start_date": null,
-   "injury_status": "Out",
+   "injury_status": "IR",
    "player_id": "11559",
    "position": "QB",
    "practice_description": null,
    "practice_participation": null,
-   "status": "Active",
+   "status": "Inactive",
    "team": "ATL"
   },
   {
@@ -1055,23 +1055,6 @@
    "practice_participation": null,
    "status": "Active",
    "team": "WAS"
-  },
-  {
-   "fantasy_positions": [
-    "RB"
-   ],
-   "full_name": "Jawhar Jordan",
-   "gsis_id": null,
-   "injury_body_part": "Undisclosed",
-   "injury_notes": null,
-   "injury_start_date": null,
-   "injury_status": "Out",
-   "player_id": "11588",
-   "position": "RB",
-   "practice_description": null,
-   "practice_participation": null,
-   "status": "Active",
-   "team": "HOU"
   },
   {
    "fantasy_positions": [
@@ -2588,6 +2571,23 @@
   },
   {
    "fantasy_positions": [
+    "RB"
+   ],
+   "full_name": "Quinshon Judkins",
+   "gsis_id": null,
+   "injury_body_part": "Concussion",
+   "injury_notes": null,
+   "injury_start_date": null,
+   "injury_status": "Questionable",
+   "player_id": "12512",
+   "position": "RB",
+   "practice_description": null,
+   "practice_participation": null,
+   "status": "Active",
+   "team": "CLE"
+  },
+  {
+   "fantasy_positions": [
     "TE"
    ],
    "full_name": "Colston Loveland",
@@ -2935,9 +2935,9 @@
    "full_name": "Aireontae Ersery",
    "gsis_id": null,
    "injury_body_part": "Groin",
-   "injury_notes": null,
+   "injury_notes": "Strain",
    "injury_start_date": null,
-   "injury_status": "Questionable",
+   "injury_status": "Doubtful",
    "player_id": "12600",
    "position": "OL",
    "practice_description": null,
@@ -8395,6 +8395,23 @@
    "practice_participation": null,
    "status": "Active",
    "team": null
+  },
+  {
+   "fantasy_positions": [
+    "RB"
+   ],
+   "full_name": "David Montgomery",
+   "gsis_id": " 00-0035685",
+   "injury_body_part": "Foot",
+   "injury_notes": null,
+   "injury_start_date": null,
+   "injury_status": "IR",
+   "player_id": "5892",
+   "position": "RB",
+   "practice_description": null,
+   "practice_participation": null,
+   "status": "Inactive",
+   "team": "HOU"
   },
   {
    "fantasy_positions": [

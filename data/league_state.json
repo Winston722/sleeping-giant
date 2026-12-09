@@ -154,6 +154,7 @@
     "13434",
     "13453",
     "13454",
+    "13455",
     "13458",
     "13477",
     "13533",
@@ -304,7 +305,6 @@
     "9500",
     "9508",
     "9509",
-    "9511",
     "9753",
     "9756",
     "9758",
@@ -1218,6 +1218,12 @@
       "position": "CB"
     },
     {
+      "id": "13455",
+      "gsis_id": null,
+      "name": "TJ Parker",
+      "position": "DE"
+    },
+    {
       "id": "13458",
       "gsis_id": null,
       "name": "Derrick Moore",
@@ -2115,12 +2121,6 @@
       "id": "9509",
       "gsis_id": null,
       "name": "Bijan Robinson",
-      "position": "RB"
-    },
-    {
-      "id": "9511",
-      "gsis_id": null,
-      "name": "Keaton Mitchell",
       "position": "RB"
     },
     {
