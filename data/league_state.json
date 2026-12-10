@@ -1,10 +1,9 @@
 {
-  "as_of": "2026-12-06",
+  "as_of": "2026-12-10",
   "id_type": "sleeper",
   "num_teams": 8,
   "rostered_player_ids": [
     "10213",
-    "10219",
     "10222",
     "10229",
     "10232",
@@ -43,6 +42,7 @@
     "11646",
     "11655",
     "1166",
+    "11663",
     "11667",
     "11669",
     "11678",
@@ -50,13 +50,13 @@
     "11685",
     "11705",
     "11727",
+    "11729",
     "11739",
     "11760",
     "11783",
     "12469",
     "12474",
     "12481",
-    "12483",
     "12487",
     "12489",
     "12490",
@@ -73,6 +73,7 @@
     "12518",
     "12519",
     "12522",
+    "12524",
     "12526",
     "12527",
     "12529",
@@ -117,7 +118,6 @@
     "13317",
     "13319",
     "13320",
-    "13322",
     "13330",
     "13337",
     "13340",
@@ -154,6 +154,7 @@
     "13434",
     "13453",
     "13454",
+    "13455",
     "13458",
     "13477",
     "13533",
@@ -189,6 +190,7 @@
     "4971",
     "4983",
     "4984",
+    "5001",
     "5012",
     "5017",
     "5022",
@@ -220,7 +222,6 @@
     "6141",
     "6183",
     "6217",
-    "6302",
     "6770",
     "6782",
     "6786",
@@ -304,7 +305,6 @@
     "9500",
     "9508",
     "9509",
-    "9511",
     "9753",
     "9756",
     "9758",
@@ -316,12 +316,6 @@
       "gsis_id": null,
       "name": "Tre Tucker",
       "position": "WR"
-    },
-    {
-      "id": "10219",
-      "gsis_id": null,
-      "name": "Chris Rodriguez Jr.",
-      "position": "RB"
     },
     {
       "id": "10222",
@@ -552,6 +546,12 @@
       "position": "QB"
     },
     {
+      "id": "11663",
+      "gsis_id": null,
+      "name": "Chop Robinson",
+      "position": "DE"
+    },
+    {
       "id": "11667",
       "gsis_id": null,
       "name": "Dallas Turner",
@@ -594,6 +594,12 @@
       "position": "LB"
     },
     {
+      "id": "11729",
+      "gsis_id": null,
+      "name": "Sione Vaki",
+      "position": "RB"
+    },
+    {
       "id": "11739",
       "gsis_id": null,
       "name": "Evan Williams",
@@ -628,12 +634,6 @@
       "gsis_id": null,
       "name": "Cam Skattebo",
       "position": "RB"
-    },
-    {
-      "id": "12483",
-      "gsis_id": null,
-      "name": "Jack Bech",
-      "position": "WR"
     },
     {
       "id": "12487",
@@ -729,6 +729,12 @@
       "id": "12522",
       "gsis_id": null,
       "name": "Cam Ward",
+      "position": "QB"
+    },
+    {
+      "id": "12524",
+      "gsis_id": null,
+      "name": "Shedeur Sanders",
       "position": "QB"
     },
     {
@@ -996,12 +1002,6 @@
       "position": "WR"
     },
     {
-      "id": "13322",
-      "gsis_id": null,
-      "name": "Sam Roush",
-      "position": "TE"
-    },
-    {
       "id": "13330",
       "gsis_id": null,
       "name": "Kenyon Sadiq",
@@ -1218,6 +1218,12 @@
       "position": "CB"
     },
     {
+      "id": "13455",
+      "gsis_id": null,
+      "name": "TJ Parker",
+      "position": "DE"
+    },
+    {
       "id": "13458",
       "gsis_id": null,
       "name": "Derrick Moore",
@@ -1428,6 +1434,12 @@
       "position": "QB"
     },
     {
+      "id": "5001",
+      "gsis_id": "00-0034383",
+      "name": "Dalton Schultz",
+      "position": "TE"
+    },
+    {
       "id": "5012",
       "gsis_id": "00-0034753",
       "name": "Mark Andrews",
@@ -1611,12 +1623,6 @@
       "id": "6217",
       "gsis_id": " 00-0035276",
       "name": "Blake Cashman",
-      "position": "LB"
-    },
-    {
-      "id": "6302",
-      "gsis_id": " 00-0035316",
-      "name": "Kaden Elliss",
       "position": "LB"
     },
     {
@@ -2115,12 +2121,6 @@
       "id": "9509",
       "gsis_id": null,
       "name": "Bijan Robinson",
-      "position": "RB"
-    },
-    {
-      "id": "9511",
-      "gsis_id": null,
-      "name": "Keaton Mitchell",
       "position": "RB"
     },
     {
