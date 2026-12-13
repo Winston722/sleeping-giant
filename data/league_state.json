@@ -3,7 +3,6 @@
   "id_type": "sleeper",
   "num_teams": 8,
   "rostered_player_ids": [
-    "10213",
     "10222",
     "10229",
     "10232",
@@ -163,7 +162,6 @@
     "1479",
     "2133",
     "2216",
-    "2306",
     "2393",
     "2449",
     "2617",
@@ -277,6 +275,7 @@
     "8161",
     "8167",
     "8183",
+    "8205",
     "8210",
     "8228",
     "8266",
@@ -310,12 +309,6 @@
     "9997"
   ],
   "rostered_players": [
-    {
-      "id": "10213",
-      "gsis_id": null,
-      "name": "Tre Tucker",
-      "position": "WR"
-    },
     {
       "id": "10222",
       "gsis_id": null,
@@ -1271,12 +1264,6 @@
       "position": "WR"
     },
     {
-      "id": "2306",
-      "gsis_id": "00-0031503",
-      "name": "Jameis Winston",
-      "position": "QB"
-    },
-    {
       "id": "2393",
       "gsis_id": "00-0031565",
       "name": "Danielle Hunter",
@@ -1955,6 +1942,12 @@
       "position": "QB"
     },
     {
+      "id": "8205",
+      "gsis_id": null,
+      "name": "Isiah Pacheco",
+      "position": "RB"
+    },
+    {
       "id": "8210",
       "gsis_id": null,
       "name": "Chig Okonkwo",
@@ -2141,5 +2134,5 @@
       "position": "WR"
     }
   ],
-  "_gsis_resolved": 65
+  "_gsis_resolved": 64
 }
