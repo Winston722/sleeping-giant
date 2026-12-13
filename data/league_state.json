@@ -257,6 +257,7 @@
     "7672",
     "7726",
     "7841",
+    "7970",
     "8110",
     "8112",
     "8126",
@@ -289,12 +290,10 @@
     "8355",
     "8364",
     "8385",
-    "8392",
     "8395",
     "8408",
     "9221",
     "9224",
-    "9225",
     "9226",
     "9228",
     "9480",
@@ -1836,6 +1835,12 @@
       "position": "LB"
     },
     {
+      "id": "7970",
+      "gsis_id": null,
+      "name": "Ar'Darius Washington",
+      "position": "DB"
+    },
+    {
       "id": "8110",
       "gsis_id": null,
       "name": "Jake Ferguson",
@@ -2028,12 +2033,6 @@
       "position": "DL"
     },
     {
-      "id": "8392",
-      "gsis_id": null,
-      "name": "Nick Cross",
-      "position": "DB"
-    },
-    {
       "id": "8395",
       "gsis_id": null,
       "name": "Dane Belton",
@@ -2055,12 +2054,6 @@
       "id": "9224",
       "gsis_id": null,
       "name": "Chase Brown",
-      "position": "RB"
-    },
-    {
-      "id": "9225",
-      "gsis_id": null,
-      "name": "Tank Bigsby",
       "position": "RB"
     },
     {

@@ -4087,6 +4087,22 @@
     "team": "NYJ",
     "years_exp": 5
   },
+  "7970": {
+    "age": 27,
+    "birth_date": "1999-11-02",
+    "fantasy_positions": [
+      "DB"
+    ],
+    "first_name": "Ar'Darius",
+    "full_name": "Ar'Darius Washington",
+    "gsis_id": null,
+    "last_name": "Washington",
+    "player_id": "7970",
+    "position": "DB",
+    "status": "Active",
+    "team": "NYG",
+    "years_exp": 5
+  },
   "8110": {
     "age": 27,
     "birth_date": "1999-01-18",
@@ -4602,22 +4618,6 @@
     "team": "KC",
     "years_exp": 4
   },
-  "8392": {
-    "age": 25,
-    "birth_date": "2001-09-10",
-    "fantasy_positions": [
-      "DB"
-    ],
-    "first_name": "Nick",
-    "full_name": "Nick Cross",
-    "gsis_id": null,
-    "last_name": "Cross",
-    "player_id": "8392",
-    "position": "DB",
-    "status": "Active",
-    "team": "WAS",
-    "years_exp": 4
-  },
   "8395": {
     "age": 26,
     "birth_date": "2000-12-07",
@@ -4680,22 +4680,6 @@
     "position": "RB",
     "status": "Active",
     "team": "CIN",
-    "years_exp": 3
-  },
-  "9225": {
-    "age": 24,
-    "birth_date": "2002-08-30",
-    "fantasy_positions": [
-      "RB"
-    ],
-    "first_name": "Tank",
-    "full_name": "Tank Bigsby",
-    "gsis_id": null,
-    "last_name": "Bigsby",
-    "player_id": "9225",
-    "position": "RB",
-    "status": "Active",
-    "team": "PHI",
     "years_exp": 3
   },
   "9226": {
