@@ -1,9 +1,8 @@
 {
-  "as_of": "2026-12-12",
+  "as_of": "2026-12-14",
   "id_type": "sleeper",
   "num_teams": 8,
   "rostered_player_ids": [
-    "10213",
     "10222",
     "10229",
     "10232",
@@ -163,7 +162,6 @@
     "1479",
     "2133",
     "2216",
-    "2306",
     "2393",
     "2449",
     "2617",
@@ -257,6 +255,7 @@
     "7672",
     "7726",
     "7841",
+    "7970",
     "8110",
     "8112",
     "8126",
@@ -276,6 +275,7 @@
     "8161",
     "8167",
     "8183",
+    "8205",
     "8210",
     "8228",
     "8266",
@@ -289,12 +289,10 @@
     "8355",
     "8364",
     "8385",
-    "8392",
     "8395",
     "8408",
     "9221",
     "9224",
-    "9225",
     "9226",
     "9228",
     "9480",
@@ -311,12 +309,6 @@
     "9997"
   ],
   "rostered_players": [
-    {
-      "id": "10213",
-      "gsis_id": null,
-      "name": "Tre Tucker",
-      "position": "WR"
-    },
     {
       "id": "10222",
       "gsis_id": null,
@@ -1272,12 +1264,6 @@
       "position": "WR"
     },
     {
-      "id": "2306",
-      "gsis_id": "00-0031503",
-      "name": "Jameis Winston",
-      "position": "QB"
-    },
-    {
       "id": "2393",
       "gsis_id": "00-0031565",
       "name": "Danielle Hunter",
@@ -1836,6 +1822,12 @@
       "position": "LB"
     },
     {
+      "id": "7970",
+      "gsis_id": null,
+      "name": "Ar'Darius Washington",
+      "position": "DB"
+    },
+    {
       "id": "8110",
       "gsis_id": null,
       "name": "Jake Ferguson",
@@ -1950,6 +1942,12 @@
       "position": "QB"
     },
     {
+      "id": "8205",
+      "gsis_id": null,
+      "name": "Isiah Pacheco",
+      "position": "RB"
+    },
+    {
       "id": "8210",
       "gsis_id": null,
       "name": "Chig Okonkwo",
@@ -2028,12 +2026,6 @@
       "position": "DL"
     },
     {
-      "id": "8392",
-      "gsis_id": null,
-      "name": "Nick Cross",
-      "position": "DB"
-    },
-    {
       "id": "8395",
       "gsis_id": null,
       "name": "Dane Belton",
@@ -2055,12 +2047,6 @@
       "id": "9224",
       "gsis_id": null,
       "name": "Chase Brown",
-      "position": "RB"
-    },
-    {
-      "id": "9225",
-      "gsis_id": null,
-      "name": "Tank Bigsby",
       "position": "RB"
     },
     {
@@ -2148,5 +2134,5 @@
       "position": "WR"
     }
   ],
-  "_gsis_resolved": 65
+  "_gsis_resolved": 64
 }

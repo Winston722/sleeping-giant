@@ -1,20 +1,4 @@
 {
-  "10213": {
-    "age": 25,
-    "birth_date": "2001-03-08",
-    "fantasy_positions": [
-      "WR"
-    ],
-    "first_name": "Tre",
-    "full_name": "Tre Tucker",
-    "gsis_id": null,
-    "last_name": "Tucker",
-    "player_id": "10213",
-    "position": "WR",
-    "status": "Active",
-    "team": "LV",
-    "years_exp": 3
-  },
   "10222": {
     "age": 26,
     "birth_date": "2000-04-28",
@@ -227,7 +211,7 @@
     "years_exp": 3
   },
   "10927": {
-    "age": 25,
+    "age": 26,
     "birth_date": "2000-12-14",
     "fantasy_positions": [
       "DB"
@@ -420,7 +404,7 @@
     "years_exp": 2
   },
   "11604": {
-    "age": 23,
+    "age": 24,
     "birth_date": "2002-12-13",
     "fantasy_positions": [
       "TE"
@@ -607,7 +591,7 @@
     "last_name": "Tracy Jr.",
     "player_id": "11655",
     "position": "RB",
-    "status": "Inactive",
+    "status": "Active",
     "team": "NYG",
     "years_exp": 2
   },
@@ -790,7 +774,7 @@
     "years_exp": 2
   },
   "11760": {
-    "age": 23,
+    "age": 24,
     "birth_date": "2002-12-14",
     "fantasy_positions": [
       "DL"
@@ -1530,7 +1514,7 @@
     "years_exp": 0
   },
   "13276": {
-    "age": 22,
+    "age": 23,
     "birth_date": "2003-12-14",
     "fantasy_positions": [
       "WR"
@@ -2574,22 +2558,6 @@
     "team": "SF",
     "years_exp": 12
   },
-  "2306": {
-    "age": 32,
-    "birth_date": "1994-01-06",
-    "fantasy_positions": [
-      "QB"
-    ],
-    "first_name": "Jameis",
-    "full_name": "Jameis Winston",
-    "gsis_id": "00-0031503",
-    "last_name": "Winston",
-    "player_id": "2306",
-    "position": "QB",
-    "status": "Active",
-    "team": "NYG",
-    "years_exp": 11
-  },
   "2393": {
     "age": 32,
     "birth_date": "1994-10-29",
@@ -3121,7 +3089,7 @@
     "years_exp": 8
   },
   "5726": {
-    "age": 30,
+    "age": 31,
     "birth_date": "1995-12-14",
     "fantasy_positions": [
       "LB"
@@ -3186,7 +3154,7 @@
     "years_exp": 7
   },
   "5846": {
-    "age": 28,
+    "age": 29,
     "birth_date": "1997-12-14",
     "fantasy_positions": [
       "WR"
@@ -4087,6 +4055,22 @@
     "team": "NYJ",
     "years_exp": 5
   },
+  "7970": {
+    "age": 27,
+    "birth_date": "1999-11-02",
+    "fantasy_positions": [
+      "DB"
+    ],
+    "first_name": "Ar'Darius",
+    "full_name": "Ar'Darius Washington",
+    "gsis_id": null,
+    "last_name": "Washington",
+    "player_id": "7970",
+    "position": "DB",
+    "status": "Active",
+    "team": "NYG",
+    "years_exp": 5
+  },
   "8110": {
     "age": 27,
     "birth_date": "1999-01-18",
@@ -4391,6 +4375,22 @@
     "team": "SF",
     "years_exp": 4
   },
+  "8205": {
+    "age": 27,
+    "birth_date": "1999-03-02",
+    "fantasy_positions": [
+      "RB"
+    ],
+    "first_name": "Isiah",
+    "full_name": "Isiah Pacheco",
+    "gsis_id": null,
+    "last_name": "Pacheco",
+    "player_id": "8205",
+    "position": "RB",
+    "status": "Active",
+    "team": "DET",
+    "years_exp": 4
+  },
   "8210": {
     "age": 27,
     "birth_date": "1999-09-08",
@@ -4440,7 +4440,7 @@
     "years_exp": 4
   },
   "8267": {
-    "age": 25,
+    "age": 26,
     "birth_date": "2000-12-13",
     "fantasy_positions": [
       "LB"
@@ -4602,22 +4602,6 @@
     "team": "KC",
     "years_exp": 4
   },
-  "8392": {
-    "age": 25,
-    "birth_date": "2001-09-10",
-    "fantasy_positions": [
-      "DB"
-    ],
-    "first_name": "Nick",
-    "full_name": "Nick Cross",
-    "gsis_id": null,
-    "last_name": "Cross",
-    "player_id": "8392",
-    "position": "DB",
-    "status": "Active",
-    "team": "WAS",
-    "years_exp": 4
-  },
   "8395": {
     "age": 26,
     "birth_date": "2000-12-07",
@@ -4680,22 +4664,6 @@
     "position": "RB",
     "status": "Active",
     "team": "CIN",
-    "years_exp": 3
-  },
-  "9225": {
-    "age": 24,
-    "birth_date": "2002-08-30",
-    "fantasy_positions": [
-      "RB"
-    ],
-    "first_name": "Tank",
-    "full_name": "Tank Bigsby",
-    "gsis_id": null,
-    "last_name": "Bigsby",
-    "player_id": "9225",
-    "position": "RB",
-    "status": "Inactive",
-    "team": "PHI",
     "years_exp": 3
   },
   "9226": {
