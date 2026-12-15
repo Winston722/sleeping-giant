@@ -4034,6 +4034,23 @@
   },
   {
    "fantasy_positions": [
+    "DL"
+   ],
+   "full_name": "Jalen McLeod",
+   "gsis_id": null,
+   "injury_body_part": "Concussion",
+   "injury_notes": null,
+   "injury_start_date": null,
+   "injury_status": "Questionable",
+   "player_id": "12708",
+   "position": "DE",
+   "practice_description": null,
+   "practice_participation": null,
+   "status": "Active",
+   "team": "JAX"
+  },
+  {
+   "fantasy_positions": [
     "K"
    ],
    "full_name": "Tyler Loop",
@@ -6346,23 +6363,6 @@
   },
   {
    "fantasy_positions": [
-    "DL"
-   ],
-   "full_name": "DeMonte Capehart",
-   "gsis_id": null,
-   "injury_body_part": "Coach's Decision",
-   "injury_notes": null,
-   "injury_start_date": null,
-   "injury_status": "Out",
-   "player_id": "13519",
-   "position": "DT",
-   "practice_description": null,
-   "practice_participation": null,
-   "status": "Active",
-   "team": "TB"
-  },
-  {
-   "fantasy_positions": [
     "WR"
    ],
    "full_name": "Robert Woods",
@@ -7864,24 +7864,6 @@
    "practice_participation": null,
    "status": "Active",
    "team": null
-  },
-  {
-   "fantasy_positions": [
-    "DL",
-    "LB"
-   ],
-   "full_name": "Bud Dupree",
-   "gsis_id": "00-0032146",
-   "injury_body_part": "Coach's Decision",
-   "injury_notes": null,
-   "injury_start_date": null,
-   "injury_status": "Out",
-   "player_id": "2327",
-   "position": "LB",
-   "practice_description": null,
-   "practice_participation": null,
-   "status": "Active",
-   "team": "LAC"
   },
   {
    "fantasy_positions": [
@@ -13400,15 +13382,15 @@
    ],
    "full_name": "Dee Alford",
    "gsis_id": null,
-   "injury_body_part": "Arm",
-   "injury_notes": null,
+   "injury_body_part": "Forearm",
+   "injury_notes": "Surgery",
    "injury_start_date": null,
-   "injury_status": "Out",
+   "injury_status": "IR",
    "player_id": "8104",
    "position": "DB",
    "practice_description": null,
    "practice_participation": null,
-   "status": "Active",
+   "status": "Inactive",
    "team": "BUF"
   },
   {
@@ -14725,7 +14707,7 @@
    "injury_body_part": "Undisclosed",
    "injury_notes": null,
    "injury_start_date": null,
-   "injury_status": "Questionable",
+   "injury_status": "Out",
    "player_id": "8784",
    "position": "OL",
    "practice_description": null,
