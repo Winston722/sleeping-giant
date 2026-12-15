@@ -12436,6 +12436,23 @@
    "fantasy_positions": [
     "QB"
    ],
+   "full_name": "Trevor Lawrence",
+   "gsis_id": null,
+   "injury_body_part": "Concussion",
+   "injury_notes": null,
+   "injury_start_date": null,
+   "injury_status": "Questionable",
+   "player_id": "7523",
+   "position": "QB",
+   "practice_description": null,
+   "practice_participation": null,
+   "status": "Active",
+   "team": "JAX"
+  },
+  {
+   "fantasy_positions": [
+    "QB"
+   ],
    "full_name": "Mac Jones",
    "gsis_id": null,
    "injury_body_part": "Ankle",
@@ -15025,5 +15042,5 @@
  ],
  "season": "2026",
  "season_type": "regular",
- "week": 14
+ "week": 15
 }
