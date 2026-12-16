@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-14",
+  "as_of": "2026-12-16",
   "id_type": "sleeper",
   "num_teams": 8,
   "rostered_player_ids": [
@@ -17,8 +17,8 @@
     "10914",
     "10917",
     "10927",
+    "10936",
     "10940",
-    "11557",
     "11559",
     "11560",
     "11563",
@@ -32,7 +32,6 @@
     "11610",
     "11620",
     "11624",
-    "11625",
     "11628",
     "11631",
     "11632",
@@ -54,6 +53,7 @@
     "11760",
     "11783",
     "12469",
+    "12472",
     "12474",
     "12481",
     "12487",
@@ -62,6 +62,7 @@
     "12492",
     "12495",
     "12501",
+    "12502",
     "12504",
     "12506",
     "12507",
@@ -83,7 +84,6 @@
     "12545",
     "12556",
     "12562",
-    "12567",
     "12571",
     "12574",
     "12578",
@@ -221,7 +221,6 @@
     "6183",
     "6217",
     "6770",
-    "6782",
     "6786",
     "6788",
     "6790",
@@ -295,12 +294,14 @@
     "9224",
     "9226",
     "9228",
+    "9229",
     "9480",
     "9484",
     "9487",
     "9488",
     "9493",
     "9500",
+    "9506",
     "9508",
     "9509",
     "9753",
@@ -394,16 +395,16 @@
       "position": "DB"
     },
     {
+      "id": "10936",
+      "gsis_id": null,
+      "name": "Ji'Ayir Brown",
+      "position": "DB"
+    },
+    {
       "id": "10940",
       "gsis_id": null,
       "name": "Nick Herbig",
       "position": "LB"
-    },
-    {
-      "id": "11557",
-      "gsis_id": null,
-      "name": "Joe Milton",
-      "position": "QB"
     },
     {
       "id": "11559",
@@ -481,12 +482,6 @@
       "id": "11624",
       "gsis_id": null,
       "name": "Xavier Worthy",
-      "position": "WR"
-    },
-    {
-      "id": "11625",
-      "gsis_id": null,
-      "name": "Adonai Mitchell",
       "position": "WR"
     },
     {
@@ -616,6 +611,12 @@
       "position": "RB"
     },
     {
+      "id": "12472",
+      "gsis_id": null,
+      "name": "Raheim Sanders",
+      "position": "RB"
+    },
+    {
       "id": "12474",
       "gsis_id": null,
       "name": "Woody Marks",
@@ -662,6 +663,12 @@
       "gsis_id": null,
       "name": "Matthew Golden",
       "position": "WR"
+    },
+    {
+      "id": "12502",
+      "gsis_id": null,
+      "name": "Gunnar Helm",
+      "position": "TE"
     },
     {
       "id": "12504",
@@ -788,12 +795,6 @@
       "gsis_id": null,
       "name": "Nic Scourton",
       "position": "DL"
-    },
-    {
-      "id": "12567",
-      "gsis_id": null,
-      "name": "Malaki Starks",
-      "position": "DB"
     },
     {
       "id": "12571",
@@ -1618,12 +1619,6 @@
       "position": "QB"
     },
     {
-      "id": "6782",
-      "gsis_id": null,
-      "name": "Chase Young",
-      "position": "DE"
-    },
-    {
       "id": "6786",
       "gsis_id": null,
       "name": "CeeDee Lamb",
@@ -2062,6 +2057,12 @@
       "position": "QB"
     },
     {
+      "id": "9229",
+      "gsis_id": null,
+      "name": "Anthony Richardson Sr.",
+      "position": "QB"
+    },
+    {
       "id": "9480",
       "gsis_id": null,
       "name": "Brenton Strange",
@@ -2096,6 +2097,12 @@
       "gsis_id": null,
       "name": "Josh Downs",
       "position": "WR"
+    },
+    {
+      "id": "9506",
+      "gsis_id": null,
+      "name": "Sean Tucker",
+      "position": "RB"
     },
     {
       "id": "9508",

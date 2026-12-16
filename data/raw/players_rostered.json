@@ -226,6 +226,22 @@
     "team": "CIN",
     "years_exp": 3
   },
+  "10936": {
+    "age": 26,
+    "birth_date": "2000-01-25",
+    "fantasy_positions": [
+      "DB"
+    ],
+    "first_name": "Ji'Ayir",
+    "full_name": "Ji'Ayir Brown",
+    "gsis_id": null,
+    "last_name": "Brown",
+    "player_id": "10936",
+    "position": "DB",
+    "status": "Active",
+    "team": "SF",
+    "years_exp": 3
+  },
   "10940": {
     "age": 25,
     "birth_date": "2001-11-21",
@@ -242,22 +258,6 @@
     "status": "Active",
     "team": "PIT",
     "years_exp": 3
-  },
-  "11557": {
-    "age": 26,
-    "birth_date": "2000-03-06",
-    "fantasy_positions": [
-      "QB"
-    ],
-    "first_name": "Joe",
-    "full_name": "Joe Milton",
-    "gsis_id": null,
-    "last_name": "Milton",
-    "player_id": "11557",
-    "position": "QB",
-    "status": "Active",
-    "team": "PHI",
-    "years_exp": 2
   },
   "11559": {
     "age": 26,
@@ -465,22 +465,6 @@
     "position": "WR",
     "status": "Active",
     "team": "KC",
-    "years_exp": 2
-  },
-  "11625": {
-    "age": 24,
-    "birth_date": "2002-10-08",
-    "fantasy_positions": [
-      "WR"
-    ],
-    "first_name": "Adonai",
-    "full_name": "Adonai Mitchell",
-    "gsis_id": null,
-    "last_name": "Mitchell",
-    "player_id": "11625",
-    "position": "WR",
-    "status": "Active",
-    "team": "NYJ",
     "years_exp": 2
   },
   "11628": {
@@ -821,6 +805,22 @@
     "team": "CLE",
     "years_exp": 1
   },
+  "12472": {
+    "age": 24,
+    "birth_date": "2002-06-08",
+    "fantasy_positions": [
+      "RB"
+    ],
+    "first_name": "Raheim",
+    "full_name": "Raheim Sanders",
+    "gsis_id": null,
+    "last_name": "Sanders",
+    "player_id": "12472",
+    "position": "RB",
+    "status": "Active",
+    "team": "CLE",
+    "years_exp": 1
+  },
   "12474": {
     "age": 25,
     "birth_date": "2000-12-29",
@@ -947,6 +947,22 @@
     "position": "WR",
     "status": "Active",
     "team": "GB",
+    "years_exp": 1
+  },
+  "12502": {
+    "age": 24,
+    "birth_date": "2002-09-06",
+    "fantasy_positions": [
+      "TE"
+    ],
+    "first_name": "Gunnar",
+    "full_name": "Gunnar Helm",
+    "gsis_id": null,
+    "last_name": "Helm",
+    "player_id": "12502",
+    "position": "TE",
+    "status": "Active",
+    "team": "TEN",
     "years_exp": 1
   },
   "12504": {
@@ -1285,22 +1301,6 @@
     "position": "DL",
     "status": "Inactive",
     "team": "CAR",
-    "years_exp": 1
-  },
-  "12567": {
-    "age": 23,
-    "birth_date": "2003-11-13",
-    "fantasy_positions": [
-      "DB"
-    ],
-    "first_name": "Malaki",
-    "full_name": "Malaki Starks",
-    "gsis_id": null,
-    "last_name": "Starks",
-    "player_id": "12567",
-    "position": "DB",
-    "status": "Active",
-    "team": "BAL",
     "years_exp": 1
   },
   "12571": {
@@ -2159,7 +2159,7 @@
     "years_exp": 0
   },
   "13385": {
-    "age": 22,
+    "age": 23,
     "birth_date": "2003-12-15",
     "fantasy_positions": [
       "DB"
@@ -3133,7 +3133,7 @@
     "last_name": "Bush",
     "player_id": "5843",
     "position": "LB",
-    "status": "Active",
+    "status": "Inactive",
     "team": "CHI",
     "years_exp": 7
   },
@@ -3506,22 +3506,6 @@
     "position": "QB",
     "status": "Active",
     "team": "CIN",
-    "years_exp": 6
-  },
-  "6782": {
-    "age": 27,
-    "birth_date": "1999-04-14",
-    "fantasy_positions": [
-      "DL"
-    ],
-    "first_name": "Chase",
-    "full_name": "Chase Young",
-    "gsis_id": null,
-    "last_name": "Young",
-    "player_id": "6782",
-    "position": "DE",
-    "status": "Active",
-    "team": "NO",
     "years_exp": 6
   },
   "6786": {
@@ -4554,7 +4538,7 @@
     "years_exp": 4
   },
   "8355": {
-    "age": 25,
+    "age": 26,
     "birth_date": "2000-12-15",
     "fantasy_positions": [
       "DL",
@@ -4698,6 +4682,22 @@
     "team": "CAR",
     "years_exp": 3
   },
+  "9229": {
+    "age": 24,
+    "birth_date": "2002-05-22",
+    "fantasy_positions": [
+      "QB"
+    ],
+    "first_name": "Anthony",
+    "full_name": "Anthony Richardson Sr.",
+    "gsis_id": null,
+    "last_name": "Richardson Sr.",
+    "player_id": "9229",
+    "position": "QB",
+    "status": "Active",
+    "team": "IND",
+    "years_exp": 3
+  },
   "9480": {
     "age": 25,
     "birth_date": "2000-12-27",
@@ -4726,7 +4726,7 @@
     "last_name": "Kraft",
     "player_id": "9484",
     "position": "TE",
-    "status": "Active",
+    "status": "Inactive",
     "team": "GB",
     "years_exp": 3
   },
@@ -4792,6 +4792,22 @@
     "position": "WR",
     "status": "Active",
     "team": "KC",
+    "years_exp": 3
+  },
+  "9506": {
+    "age": 25,
+    "birth_date": "2001-10-25",
+    "fantasy_positions": [
+      "RB"
+    ],
+    "first_name": "Sean",
+    "full_name": "Sean Tucker",
+    "gsis_id": null,
+    "last_name": "Tucker",
+    "player_id": "9506",
+    "position": "RB",
+    "status": "Active",
+    "team": "TB",
     "years_exp": 3
   },
   "9508": {
