@@ -12152,6 +12152,23 @@
    "fantasy_positions": [
     "WR"
    ],
+   "full_name": "Christian Watson",
+   "gsis_id": null,
+   "injury_body_part": "Undisclosed",
+   "injury_notes": null,
+   "injury_start_date": null,
+   "injury_status": "Questionable",
+   "player_id": "8167",
+   "position": "WR",
+   "practice_description": null,
+   "practice_participation": null,
+   "status": "Active",
+   "team": "GB"
+  },
+  {
+   "fantasy_positions": [
+    "WR"
+   ],
    "full_name": "Skyy Moore",
    "gsis_id": null,
    "injury_body_part": "Ribs",
