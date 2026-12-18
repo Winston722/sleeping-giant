@@ -837,23 +837,6 @@
   },
   {
    "fantasy_positions": [
-    "DB"
-   ],
-   "full_name": "Ronnie Hickman",
-   "gsis_id": null,
-   "injury_body_part": "Concussion",
-   "injury_notes": null,
-   "injury_start_date": null,
-   "injury_status": "Questionable",
-   "player_id": "11352",
-   "position": "DB",
-   "practice_description": null,
-   "practice_participation": null,
-   "status": "Active",
-   "team": "CLE"
-  },
-  {
-   "fantasy_positions": [
     "RB"
    ],
    "full_name": "Chris Brooks",
@@ -2017,7 +2000,7 @@
    "injury_body_part": "Knee",
    "injury_notes": null,
    "injury_start_date": null,
-   "injury_status": "Out",
+   "injury_status": "Questionable",
    "player_id": "11942",
    "position": "TE",
    "practice_description": null,
@@ -2875,6 +2858,23 @@
    "practice_participation": null,
    "status": "Active",
    "team": "NYG"
+  },
+  {
+   "fantasy_positions": [
+    "OL"
+   ],
+   "full_name": "Cameron Williams",
+   "gsis_id": null,
+   "injury_body_part": "Ankle",
+   "injury_notes": null,
+   "injury_start_date": null,
+   "injury_status": "IR",
+   "player_id": "12586",
+   "position": "OL",
+   "practice_description": null,
+   "practice_participation": null,
+   "status": "Inactive",
+   "team": "ATL"
   },
   {
    "fantasy_positions": [
@@ -3983,23 +3983,6 @@
   },
   {
    "fantasy_positions": [
-    "WR"
-   ],
-   "full_name": "Omar Cooper Jr.",
-   "gsis_id": null,
-   "injury_body_part": "Ankle",
-   "injury_notes": null,
-   "injury_start_date": null,
-   "injury_status": "Questionable",
-   "player_id": "13276",
-   "position": "WR",
-   "practice_description": null,
-   "practice_participation": null,
-   "status": "Active",
-   "team": "NYJ"
-  },
-  {
-   "fantasy_positions": [
     "RB"
    ],
    "full_name": "CJ Donaldson",
@@ -4218,23 +4201,6 @@
    "practice_participation": null,
    "status": "Inactive",
    "team": "KC"
-  },
-  {
-   "fantasy_positions": [
-    "WR"
-   ],
-   "full_name": "Denzel Boston",
-   "gsis_id": null,
-   "injury_body_part": "Toe",
-   "injury_notes": null,
-   "injury_start_date": null,
-   "injury_status": "Questionable",
-   "player_id": "13346",
-   "position": "WR",
-   "practice_description": null,
-   "practice_participation": null,
-   "status": "Active",
-   "team": "CLE"
   },
   {
    "fantasy_positions": [
@@ -6188,23 +6154,6 @@
   },
   {
    "fantasy_positions": [
-    "QB"
-   ],
-   "full_name": "Carson Wentz",
-   "gsis_id": "00-0032950",
-   "injury_body_part": "Ankle",
-   "injury_notes": null,
-   "injury_start_date": null,
-   "injury_status": "Questionable",
-   "player_id": "3161",
-   "position": "QB",
-   "practice_description": null,
-   "practice_participation": null,
-   "status": "Active",
-   "team": "MIN"
-  },
-  {
-   "fantasy_positions": [
     "DB"
    ],
    "full_name": "Artie Burns",
@@ -6426,24 +6375,6 @@
   },
   {
    "fantasy_positions": [
-    "LB",
-    "LS"
-   ],
-   "full_name": "Luke Rhodes",
-   "gsis_id": "00-0032753",
-   "injury_body_part": "Hamstring",
-   "injury_notes": null,
-   "injury_start_date": null,
-   "injury_status": "Questionable",
-   "player_id": "3598",
-   "position": "LS",
-   "practice_description": null,
-   "practice_participation": null,
-   "status": "Active",
-   "team": "IND"
-  },
-  {
-   "fantasy_positions": [
     "RB"
    ],
    "full_name": "C.J. Ham",
@@ -6469,13 +6400,30 @@
    "injury_body_part": "Concussion",
    "injury_notes": null,
    "injury_start_date": null,
-   "injury_status": "Out",
+   "injury_status": "Doubtful",
    "player_id": "3888",
    "position": "G",
    "practice_description": null,
    "practice_participation": null,
    "status": "Active",
    "team": "WAS"
+  },
+  {
+   "fantasy_positions": [
+    "QB"
+   ],
+   "full_name": "Deshaun Watson",
+   "gsis_id": "00-0033537",
+   "injury_body_part": "Concussion",
+   "injury_notes": null,
+   "injury_start_date": null,
+   "injury_status": "Questionable",
+   "player_id": "4017",
+   "position": "QB",
+   "practice_description": null,
+   "practice_participation": null,
+   "status": "Active",
+   "team": "CLE"
   },
   {
    "fantasy_positions": [
@@ -8785,23 +8733,6 @@
    "practice_participation": null,
    "status": "Inactive",
    "team": "LAC"
-  },
-  {
-   "fantasy_positions": [
-    "LB"
-   ],
-   "full_name": "Blake Cashman",
-   "gsis_id": " 00-0035276",
-   "injury_body_part": "Concussion",
-   "injury_notes": null,
-   "injury_start_date": null,
-   "injury_status": "Questionable",
-   "player_id": "6217",
-   "position": "LB",
-   "practice_description": null,
-   "practice_participation": null,
-   "status": "Active",
-   "team": "MIN"
   },
   {
    "fantasy_positions": [

@@ -36,6 +36,18 @@ things were added when the consolidation landed, and neither is optional:
   data/raw/matchups.json           per-week results, keyed by week. Empty until
                                    the season starts.
 
+And for the playoffs (dave-ledger matchup odds, 2026-12-11):
+
+  data/raw/winners_bracket.json    Sleeper's playoff brackets as served: each
+  data/raw/losers_bracket.json     round's games (r, m), the rosters in them
+                                   (t1, t2) or where they come from (t1_from,
+                                   t2_from: the winner or loser of an earlier
+                                   game), the winner and loser once decided and
+                                   the place a game settles (p). Without them a
+                                   playoff week's pairings are guesses from the
+                                   standings. Empty lists before Sleeper builds
+                                   the bracket.
+
 One more, for DAVE's injury estimates (dave-ledger backlog, 2026-09-30):
 
   data/raw/injuries/<date>.json    every NFL player Sleeper lists with an
@@ -240,6 +252,11 @@ def main() -> None:
     users = _get(f"league/{league_id}/users")
     state = _get("state/nfl")
     traded_picks = _get(f"league/{league_id}/traded_picks")
+    # the playoff brackets: who meets whom in each playoff round and for which place (an empty list until Sleeper
+    # builds them at the end of the regular season)
+    winners_bracket = _get(f"league/{league_id}/winners_bracket") or []
+    losers_bracket = _get(f"league/{league_id}/losers_bracket") or []
+    print(f"  brackets: {len(winners_bracket)} winners' games, {len(losers_bracket)} losers' games")
 
     # The player dictionary is ~5MB and carries each player's gsis_id — the reliable
     # way to resolve brand-new rookies. Gitignored (not committed), fetched fresh.
@@ -285,6 +302,7 @@ def main() -> None:
         ("league", league), ("rosters", rosters), ("users", users),
         ("state", state), ("traded_picks", traded_picks),
         ("matchups", matchups), ("players_rostered", rostered), ("transactions", transactions),
+        ("winners_bracket", winners_bracket), ("losers_bracket", losers_bracket),
     ]:
         (RAW / f"{name}.json").write_text(json.dumps(payload, indent=2, sort_keys=True) + "\n")
 

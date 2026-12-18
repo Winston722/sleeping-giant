@@ -27,7 +27,7 @@
    "injury_body_part": "Hamstring",
    "injury_notes": null,
    "injury_start_date": null,
-   "injury_status": "Out",
+   "injury_status": "Questionable",
    "player_id": "10220",
    "position": "TE",
    "practice_description": null,
@@ -318,7 +318,7 @@
    "injury_body_part": "Knee - MCL",
    "injury_notes": "Sprain",
    "injury_start_date": null,
-   "injury_status": "Questionable",
+   "injury_status": "Doubtful",
    "player_id": "10921",
    "position": "DL",
    "practice_description": null,
@@ -821,23 +821,6 @@
   },
   {
    "fantasy_positions": [
-    "LB"
-   ],
-   "full_name": "Claudin Cherelus",
-   "gsis_id": null,
-   "injury_body_part": "Undisclosed",
-   "injury_notes": null,
-   "injury_start_date": null,
-   "injury_status": "Out",
-   "player_id": "11305",
-   "position": "LB",
-   "practice_description": null,
-   "practice_participation": null,
-   "status": "Active",
-   "team": "CAR"
-  },
-  {
-   "fantasy_positions": [
     "DB"
    ],
    "full_name": "Trey Dean",
@@ -903,6 +886,23 @@
    "practice_participation": null,
    "status": "Inactive",
    "team": "NE"
+  },
+  {
+   "fantasy_positions": [
+    "WR"
+   ],
+   "full_name": "Tyrell Shavers",
+   "gsis_id": null,
+   "injury_body_part": "Knee - ACL",
+   "injury_notes": "Surgery",
+   "injury_start_date": null,
+   "injury_status": "PUP",
+   "player_id": "11377",
+   "position": "WR",
+   "practice_description": null,
+   "practice_participation": null,
+   "status": "Active",
+   "team": "BUF"
   },
   {
    "fantasy_positions": [
@@ -1219,7 +1219,7 @@
    "injury_body_part": "Hamstring",
    "injury_notes": null,
    "injury_start_date": null,
-   "injury_status": "Out",
+   "injury_status": "Questionable",
    "player_id": "11628",
    "position": "WR",
    "practice_description": null,
@@ -1365,6 +1365,23 @@
   },
   {
    "fantasy_positions": [
+    "DB"
+   ],
+   "full_name": "Kamari Lassiter",
+   "gsis_id": null,
+   "injury_body_part": "Wrist",
+   "injury_notes": null,
+   "injury_start_date": null,
+   "injury_status": "Questionable",
+   "player_id": "11685",
+   "position": "DB",
+   "practice_description": null,
+   "practice_participation": null,
+   "status": "Active",
+   "team": "HOU"
+  },
+  {
+   "fantasy_positions": [
     "LB"
    ],
    "full_name": "Edgerrin Cooper",
@@ -1491,12 +1508,12 @@
    "injury_body_part": "Ankle",
    "injury_notes": "Dislocated",
    "injury_start_date": null,
-   "injury_status": "IR",
+   "injury_status": "Out",
    "player_id": "11733",
    "position": "OL",
    "practice_description": null,
    "practice_participation": null,
-   "status": "Inactive",
+   "status": "Active",
    "team": "PIT"
   },
   {
@@ -2035,12 +2052,12 @@
    "injury_body_part": "Foot",
    "injury_notes": null,
    "injury_start_date": null,
-   "injury_status": "IR",
+   "injury_status": "Questionable",
    "player_id": "11929",
    "position": "DE",
    "practice_description": null,
    "practice_participation": null,
-   "status": "Inactive",
+   "status": "Active",
    "team": "MIN"
   },
   {
@@ -2577,7 +2594,7 @@
    "injury_body_part": "Concussion",
    "injury_notes": null,
    "injury_start_date": null,
-   "injury_status": "Out",
+   "injury_status": "Doubtful",
    "player_id": "12474",
    "position": "RB",
    "practice_description": null,
@@ -3140,7 +3157,7 @@
    "injury_body_part": "Knee",
    "injury_notes": null,
    "injury_start_date": null,
-   "injury_status": "Out",
+   "injury_status": "Doubtful",
    "player_id": "12642",
    "position": "OT",
    "practice_description": null,
@@ -4019,6 +4036,23 @@
    "fantasy_positions": [
     "WR"
    ],
+   "full_name": "Max Hurleman",
+   "gsis_id": null,
+   "injury_body_part": "Undisclosed",
+   "injury_notes": null,
+   "injury_start_date": null,
+   "injury_status": "Out",
+   "player_id": "13200",
+   "position": "WR",
+   "practice_description": null,
+   "practice_participation": null,
+   "status": "Active",
+   "team": "PIT"
+  },
+  {
+   "fantasy_positions": [
+    "WR"
+   ],
    "full_name": "Dalevon Campbell",
    "gsis_id": null,
    "injury_body_part": "Leg",
@@ -4218,6 +4252,23 @@
    "practice_participation": null,
    "status": "Active",
    "team": null
+  },
+  {
+   "fantasy_positions": [
+    "RB"
+   ],
+   "full_name": "Adam Randall",
+   "gsis_id": null,
+   "injury_body_part": "Undisclosed",
+   "injury_notes": null,
+   "injury_start_date": null,
+   "injury_status": "IR",
+   "player_id": "13302",
+   "position": "RB",
+   "practice_description": null,
+   "practice_participation": null,
+   "status": "Inactive",
+   "team": "BAL"
   },
   {
    "fantasy_positions": [
@@ -4916,6 +4967,23 @@
    "practice_participation": null,
    "status": "Inactive",
    "team": "MIA"
+  },
+  {
+   "fantasy_positions": [
+    "DB"
+   ],
+   "full_name": "Will Lee III",
+   "gsis_id": null,
+   "injury_body_part": "Hamstring",
+   "injury_notes": null,
+   "injury_start_date": null,
+   "injury_status": "Questionable",
+   "player_id": "13485",
+   "position": "CB",
+   "practice_description": null,
+   "practice_participation": null,
+   "status": "Active",
+   "team": "CAR"
   },
   {
    "fantasy_positions": [
@@ -6263,7 +6331,7 @@
    "injury_body_part": "Hamstring",
    "injury_notes": null,
    "injury_start_date": null,
-   "injury_status": "Out",
+   "injury_status": "Questionable",
    "player_id": "2393",
    "position": "DE",
    "practice_description": null,
@@ -6304,23 +6372,6 @@
    "practice_participation": null,
    "status": "Inactive",
    "team": "CLE"
-  },
-  {
-   "fantasy_positions": [
-    "TE"
-   ],
-   "full_name": "Darren Waller",
-   "gsis_id": "00-0031610",
-   "injury_body_part": "Knee",
-   "injury_notes": null,
-   "injury_start_date": null,
-   "injury_status": "Questionable",
-   "player_id": "2505",
-   "position": "TE",
-   "practice_description": null,
-   "practice_participation": null,
-   "status": "Active",
-   "team": "CAR"
   },
   {
    "fantasy_positions": [
@@ -7972,10 +8023,10 @@
    ],
    "full_name": "Charvarius Ward",
    "gsis_id": "00-0034573",
-   "injury_body_part": "Knee",
+   "injury_body_part": "Leg",
    "injury_notes": null,
    "injury_start_date": null,
-   "injury_status": "Out",
+   "injury_status": "Questionable",
    "player_id": "5493",
    "position": "CB",
    "practice_description": null,
@@ -8894,7 +8945,7 @@
    "injury_body_part": "Calf",
    "injury_notes": null,
    "injury_start_date": null,
-   "injury_status": "Out",
+   "injury_status": "Questionable",
    "player_id": "6129",
    "position": "DT",
    "practice_description": null,
@@ -9537,24 +9588,6 @@
    "practice_participation": null,
    "status": "Inactive",
    "team": null
-  },
-  {
-   "fantasy_positions": [
-    "DB",
-    "LB"
-   ],
-   "full_name": "Isaiah Simmons",
-   "gsis_id": null,
-   "injury_body_part": "Knee",
-   "injury_notes": null,
-   "injury_start_date": null,
-   "injury_status": "Questionable",
-   "player_id": "6781",
-   "position": "DB",
-   "practice_description": null,
-   "practice_participation": null,
-   "status": "Active",
-   "team": "CAR"
   },
   {
    "fantasy_positions": [
@@ -10708,7 +10741,7 @@
    "injury_body_part": "Foot",
    "injury_notes": null,
    "injury_start_date": null,
-   "injury_status": "Out",
+   "injury_status": "Questionable",
    "player_id": "7568",
    "position": "TE",
    "practice_description": null,
@@ -11078,23 +11111,6 @@
    "practice_participation": null,
    "status": "Inactive",
    "team": "NYG"
-  },
-  {
-   "fantasy_positions": [
-    "TE"
-   ],
-   "full_name": "Tommy Tremble",
-   "gsis_id": null,
-   "injury_body_part": "Knee",
-   "injury_notes": null,
-   "injury_start_date": null,
-   "injury_status": "Questionable",
-   "player_id": "7694",
-   "position": "TE",
-   "practice_description": null,
-   "practice_participation": null,
-   "status": "Active",
-   "team": "CAR"
   },
   {
    "fantasy_positions": [
@@ -12569,7 +12585,7 @@
    "injury_body_part": "Concussion",
    "injury_notes": null,
    "injury_start_date": null,
-   "injury_status": "Out",
+   "injury_status": "Questionable",
    "player_id": "8459",
    "position": "OL",
    "practice_description": null,
@@ -13186,7 +13202,7 @@
    "position": "WR",
    "practice_description": null,
    "practice_participation": null,
-   "status": "Active",
+   "status": "Inactive",
    "team": "MIN"
   }
  ],

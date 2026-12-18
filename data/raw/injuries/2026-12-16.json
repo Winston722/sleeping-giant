@@ -241,23 +241,6 @@
   },
   {
    "fantasy_positions": [
-    "DL"
-   ],
-   "full_name": "Gervon Dexter Sr.",
-   "gsis_id": null,
-   "injury_body_part": "Knee",
-   "injury_notes": null,
-   "injury_start_date": null,
-   "injury_status": "Questionable",
-   "player_id": "10899",
-   "position": "DL",
-   "practice_description": null,
-   "practice_participation": null,
-   "status": "Active",
-   "team": "ATL"
-  },
-  {
-   "fantasy_positions": [
     "LB"
    ],
    "full_name": "Daiyan Henley",
@@ -476,7 +459,7 @@
    "position": "OL",
    "practice_description": null,
    "practice_participation": null,
-   "status": "Inactive",
+   "status": "Active",
    "team": "LAR"
   },
   {
@@ -698,7 +681,7 @@
    "practice_description": null,
    "practice_participation": null,
    "status": "Active",
-   "team": null
+   "team": "MIA"
   },
   {
    "fantasy_positions": [
@@ -1414,23 +1397,6 @@
   },
   {
    "fantasy_positions": [
-    "DL"
-   ],
-   "full_name": "Jared Verse",
-   "gsis_id": null,
-   "injury_body_part": "Illness",
-   "injury_notes": null,
-   "injury_start_date": null,
-   "injury_status": "Questionable",
-   "player_id": "11665",
-   "position": "DL",
-   "practice_description": null,
-   "practice_participation": null,
-   "status": "Active",
-   "team": "CLE"
-  },
-  {
-   "fantasy_positions": [
     "OL"
    ],
    "full_name": "JC Latham",
@@ -1701,23 +1667,6 @@
    "practice_participation": null,
    "status": "Inactive",
    "team": "PIT"
-  },
-  {
-   "fantasy_positions": [
-    "DL"
-   ],
-   "full_name": "Brandon Dorlus",
-   "gsis_id": null,
-   "injury_body_part": "Illness",
-   "injury_notes": null,
-   "injury_start_date": null,
-   "injury_status": "Questionable",
-   "player_id": "11740",
-   "position": "DE",
-   "practice_description": null,
-   "practice_participation": null,
-   "status": "Active",
-   "team": "ATL"
   },
   {
    "fantasy_positions": [
@@ -2397,7 +2346,7 @@
    "practice_description": null,
    "practice_participation": null,
    "status": "Inactive",
-   "team": null
+   "team": "NE"
   },
   {
    "fantasy_positions": [
@@ -2422,10 +2371,10 @@
    ],
    "full_name": "Bryan Hudson",
    "gsis_id": null,
-   "injury_body_part": "Ankle",
-   "injury_notes": "Sprain",
+   "injury_body_part": "Foot",
+   "injury_notes": null,
    "injury_start_date": null,
-   "injury_status": "Doubtful",
+   "injury_status": "Questionable",
    "player_id": "12131",
    "position": "OL",
    "practice_description": null,
@@ -2714,7 +2663,7 @@
    "injury_body_part": "Ankle",
    "injury_notes": "Soreness",
    "injury_start_date": null,
-   "injury_status": "Questionable",
+   "injury_status": "Doubtful",
    "player_id": "12495",
    "position": "RB",
    "practice_description": null,
@@ -3116,6 +3065,23 @@
   },
   {
    "fantasy_positions": [
+    "OL"
+   ],
+   "full_name": "Cameron Williams",
+   "gsis_id": null,
+   "injury_body_part": "Illness",
+   "injury_notes": null,
+   "injury_start_date": null,
+   "injury_status": "Questionable",
+   "player_id": "12586",
+   "position": "OL",
+   "practice_description": null,
+   "practice_participation": null,
+   "status": "Active",
+   "team": "ATL"
+  },
+  {
+   "fantasy_positions": [
     "DL"
    ],
    "full_name": "Alfred Collins",
@@ -3366,7 +3332,7 @@
    "position": "DE",
    "practice_description": null,
    "practice_participation": null,
-   "status": "Inactive",
+   "status": "Active",
    "team": "NYJ"
   },
   {
@@ -3997,6 +3963,23 @@
    "practice_participation": null,
    "status": "Active",
    "team": null
+  },
+  {
+   "fantasy_positions": [
+    "LB"
+   ],
+   "full_name": "Dorian Mausi",
+   "gsis_id": null,
+   "injury_body_part": "Illness",
+   "injury_notes": null,
+   "injury_start_date": null,
+   "injury_status": "Questionable",
+   "player_id": "12944",
+   "position": "LB",
+   "practice_description": null,
+   "practice_participation": null,
+   "status": "Active",
+   "team": "TEN"
   },
   {
    "fantasy_positions": [
@@ -6586,23 +6569,6 @@
    "fantasy_positions": [
     "DL"
    ],
-   "full_name": "Maliek Collins",
-   "gsis_id": "00-0033131",
-   "injury_body_part": "Elbow",
-   "injury_notes": null,
-   "injury_start_date": null,
-   "injury_status": "Questionable",
-   "player_id": "3236",
-   "position": "DT",
-   "practice_description": null,
-   "practice_participation": null,
-   "status": "Active",
-   "team": "CLE"
-  },
-  {
-   "fantasy_positions": [
-    "DL"
-   ],
    "full_name": "Javon Hargrave",
    "gsis_id": "00-0033109",
    "injury_body_part": "Achilles",
@@ -6737,23 +6703,6 @@
   },
   {
    "fantasy_positions": [
-    "DL"
-   ],
-   "full_name": "Myles Garrett",
-   "gsis_id": "00-0033868",
-   "injury_body_part": "Knee",
-   "injury_notes": null,
-   "injury_start_date": null,
-   "injury_status": "Questionable",
-   "player_id": "3973",
-   "position": "DE",
-   "practice_description": null,
-   "practice_participation": null,
-   "status": "Active",
-   "team": "LAR"
-  },
-  {
-   "fantasy_positions": [
     "QB"
    ],
    "full_name": "Deshaun Watson",
@@ -6785,6 +6734,23 @@
    "practice_participation": null,
    "status": "Active",
    "team": "LAC"
+  },
+  {
+   "fantasy_positions": [
+    "WR"
+   ],
+   "full_name": "Chris Godwin Jr.",
+   "gsis_id": "00-0033921",
+   "injury_body_part": "Shoulder",
+   "injury_notes": "Soreness",
+   "injury_start_date": null,
+   "injury_status": "Questionable",
+   "player_id": "4037",
+   "position": "WR",
+   "practice_description": null,
+   "practice_participation": null,
+   "status": "Active",
+   "team": "TB"
   },
   {
    "fantasy_positions": [
@@ -7455,23 +7421,6 @@
   },
   {
    "fantasy_positions": [
-    "DL"
-   ],
-   "full_name": "B.J. Hill",
-   "gsis_id": "00-0034800",
-   "injury_body_part": "Illness",
-   "injury_notes": null,
-   "injury_start_date": null,
-   "injury_status": "Questionable",
-   "player_id": "5020",
-   "position": "DT",
-   "practice_description": null,
-   "practice_participation": null,
-   "status": "Active",
-   "team": "CIN"
-  },
-  {
-   "fantasy_positions": [
     "TE"
    ],
    "full_name": "Dallas Goedert",
@@ -8036,24 +7985,6 @@
   },
   {
    "fantasy_positions": [
-    "DL",
-    "LB"
-   ],
-   "full_name": "John Franklin-Myers",
-   "gsis_id": "00-0034805",
-   "injury_body_part": "Back",
-   "injury_notes": null,
-   "injury_start_date": null,
-   "injury_status": "Questionable",
-   "player_id": "5466",
-   "position": "DT",
-   "practice_description": null,
-   "practice_participation": null,
-   "status": "Active",
-   "team": "TEN"
-  },
-  {
-   "fantasy_positions": [
     "OL"
    ],
    "full_name": "Chris Schleuger",
@@ -8392,23 +8323,6 @@
   },
   {
    "fantasy_positions": [
-    "TE"
-   ],
-   "full_name": "T.J. Hockenson",
-   "gsis_id": " 00-0035229",
-   "injury_body_part": "Illness",
-   "injury_notes": null,
-   "injury_start_date": null,
-   "injury_status": "Questionable",
-   "player_id": "5844",
-   "position": "TE",
-   "practice_description": null,
-   "practice_participation": null,
-   "status": "Active",
-   "team": "MIN"
-  },
-  {
-   "fantasy_positions": [
     "QB"
    ],
    "full_name": "Drew Lock",
@@ -8493,24 +8407,6 @@
    "practice_participation": null,
    "status": "Active",
    "team": null
-  },
-  {
-   "fantasy_positions": [
-    "OG",
-    "OL"
-   ],
-   "full_name": "Elgton Jenkins",
-   "gsis_id": " 00-0035526",
-   "injury_body_part": "Knee",
-   "injury_notes": null,
-   "injury_start_date": null,
-   "injury_status": "Questionable",
-   "player_id": "5877",
-   "position": "G",
-   "practice_description": null,
-   "practice_participation": null,
-   "status": "Active",
-   "team": "CLE"
   },
   {
    "fantasy_positions": [
@@ -8613,25 +8509,6 @@
    "practice_participation": null,
    "status": "Inactive",
    "team": "DEN"
-  },
-  {
-   "fantasy_positions": [
-    "DL",
-    "OL",
-    "OT"
-   ],
-   "full_name": "Tytus Howard",
-   "gsis_id": " 00-0035234",
-   "injury_body_part": "Knee",
-   "injury_notes": null,
-   "injury_start_date": null,
-   "injury_status": "Questionable",
-   "player_id": "5901",
-   "position": "OL",
-   "practice_description": null,
-   "practice_participation": null,
-   "status": "Active",
-   "team": "CLE"
   },
   {
    "fantasy_positions": [
@@ -8738,23 +8615,6 @@
   },
   {
    "fantasy_positions": [
-    "RB"
-   ],
-   "full_name": "Tony Pollard",
-   "gsis_id": " 00-0035261",
-   "injury_body_part": "Ankle",
-   "injury_notes": null,
-   "injury_start_date": null,
-   "injury_status": "Questionable",
-   "player_id": "5967",
-   "position": "RB",
-   "practice_description": null,
-   "practice_participation": null,
-   "status": "Active",
-   "team": "TEN"
-  },
-  {
-   "fantasy_positions": [
     "OL",
     "OT"
    ],
@@ -8814,12 +8674,12 @@
    "injury_body_part": "Ankle",
    "injury_notes": null,
    "injury_start_date": null,
-   "injury_status": "IR",
+   "injury_status": "Questionable",
    "player_id": "6012",
    "position": "RB",
    "practice_description": null,
    "practice_participation": null,
-   "status": "Inactive",
+   "status": "Active",
    "team": "PIT"
   },
   {
@@ -9663,23 +9523,6 @@
   },
   {
    "fantasy_positions": [
-    "DL"
-   ],
-   "full_name": "Derrick Brown",
-   "gsis_id": null,
-   "injury_body_part": "Calf",
-   "injury_notes": null,
-   "injury_start_date": null,
-   "injury_status": "Questionable",
-   "player_id": "6784",
-   "position": "DT",
-   "practice_description": null,
-   "practice_participation": null,
-   "status": "Active",
-   "team": "CAR"
-  },
-  {
-   "fantasy_positions": [
     "WR"
    ],
    "full_name": "CeeDee Lamb",
@@ -9694,23 +9537,6 @@
    "practice_participation": null,
    "status": "Active",
    "team": "DAL"
-  },
-  {
-   "fantasy_positions": [
-    "DB"
-   ],
-   "full_name": "C.J. Henderson",
-   "gsis_id": null,
-   "injury_body_part": "Knee",
-   "injury_notes": null,
-   "injury_start_date": null,
-   "injury_status": "Questionable",
-   "player_id": "6791",
-   "position": "CB",
-   "practice_description": null,
-   "practice_participation": null,
-   "status": "Active",
-   "team": "ATL"
   },
   {
    "fantasy_positions": [
@@ -10142,23 +9968,6 @@
    "practice_participation": null,
    "status": "Inactive",
    "team": null
-  },
-  {
-   "fantasy_positions": [
-    "OL"
-   ],
-   "full_name": "Damien Lewis",
-   "gsis_id": null,
-   "injury_body_part": "Ankle",
-   "injury_notes": null,
-   "injury_start_date": null,
-   "injury_status": "Questionable",
-   "player_id": "7003",
-   "position": "G",
-   "practice_description": null,
-   "practice_participation": null,
-   "status": "Active",
-   "team": "CAR"
   },
   {
    "fantasy_positions": [
@@ -10772,40 +10581,6 @@
    "practice_participation": null,
    "status": "Active",
    "team": "SF"
-  },
-  {
-   "fantasy_positions": [
-    "TE"
-   ],
-   "full_name": "Feleipe Franks",
-   "gsis_id": null,
-   "injury_body_part": "Wrist",
-   "injury_notes": null,
-   "injury_start_date": null,
-   "injury_status": "Questionable",
-   "player_id": "7531",
-   "position": "TE",
-   "practice_description": null,
-   "practice_participation": null,
-   "status": "Active",
-   "team": "CAR"
-  },
-  {
-   "fantasy_positions": [
-    "TE"
-   ],
-   "full_name": "Kyle Pitts Sr.",
-   "gsis_id": null,
-   "injury_body_part": "Foot",
-   "injury_notes": null,
-   "injury_start_date": null,
-   "injury_status": "Questionable",
-   "player_id": "7553",
-   "position": "TE",
-   "practice_description": null,
-   "practice_participation": null,
-   "status": "Active",
-   "team": "ATL"
   },
   {
    "fantasy_positions": [
@@ -11754,23 +11529,6 @@
   },
   {
    "fantasy_positions": [
-    "RB"
-   ],
-   "full_name": "Rachaad White",
-   "gsis_id": null,
-   "injury_body_part": "Illness",
-   "injury_notes": null,
-   "injury_start_date": null,
-   "injury_status": "Questionable",
-   "player_id": "8136",
-   "position": "RB",
-   "practice_description": null,
-   "practice_participation": null,
-   "status": "Active",
-   "team": "WAS"
-  },
-  {
-   "fantasy_positions": [
     "WR"
    ],
    "full_name": "Alec Pierce",
@@ -12084,12 +11842,12 @@
    "injury_body_part": "Neck",
    "injury_notes": null,
    "injury_start_date": null,
-   "injury_status": "IR",
+   "injury_status": "Out",
    "player_id": "8290",
    "position": "DB",
    "practice_description": null,
    "practice_participation": null,
-   "status": "Inactive",
+   "status": "Active",
    "team": "IND"
   },
   {
@@ -12668,23 +12426,6 @@
   },
   {
    "fantasy_positions": [
-    "TE"
-   ],
-   "full_name": "Drew Ogletree",
-   "gsis_id": null,
-   "injury_body_part": "Knee",
-   "injury_notes": null,
-   "injury_start_date": null,
-   "injury_status": "Questionable",
-   "player_id": "8489",
-   "position": "TE",
-   "practice_description": null,
-   "practice_participation": null,
-   "status": "Active",
-   "team": "IND"
-  },
-  {
-   "fantasy_positions": [
     "DL"
    ],
    "full_name": "Sam Roberts",
@@ -13165,15 +12906,15 @@
    ],
    "full_name": "Tucker Kraft",
    "gsis_id": null,
-   "injury_body_part": "Knee - MCL",
-   "injury_notes": "Surgery",
+   "injury_body_part": "Knee",
+   "injury_notes": null,
    "injury_start_date": null,
-   "injury_status": "IR",
+   "injury_status": "Out",
    "player_id": "9484",
    "position": "TE",
    "practice_description": null,
    "practice_participation": null,
-   "status": "Inactive",
+   "status": "Active",
    "team": "GB"
   },
   {
