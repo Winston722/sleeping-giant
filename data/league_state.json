@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-18",
+  "as_of": "2026-12-20",
   "id_type": "sleeper",
   "num_teams": 8,
   "rostered_player_ids": [
@@ -48,7 +48,6 @@
     "11685",
     "11705",
     "11727",
-    "11729",
     "11739",
     "11760",
     "11783",
@@ -93,6 +92,7 @@
     "12617",
     "12622",
     "12646",
+    "12787",
     "13269",
     "13272",
     "13274",
@@ -581,12 +581,6 @@
       "position": "LB"
     },
     {
-      "id": "11729",
-      "gsis_id": null,
-      "name": "Sione Vaki",
-      "position": "RB"
-    },
-    {
       "id": "11739",
       "gsis_id": null,
       "name": "Evan Williams",
@@ -849,6 +843,12 @@
       "gsis_id": null,
       "name": "Barrett Carter",
       "position": "LB"
+    },
+    {
+      "id": "12787",
+      "gsis_id": null,
+      "name": "Josh Williams",
+      "position": "RB"
     },
     {
       "id": "13269",

@@ -725,22 +725,6 @@
     "team": "PIT",
     "years_exp": 2
   },
-  "11729": {
-    "age": 25,
-    "birth_date": "2001-07-30",
-    "fantasy_positions": [
-      "RB"
-    ],
-    "first_name": "Sione",
-    "full_name": "Sione Vaki",
-    "gsis_id": null,
-    "last_name": "Vaki",
-    "player_id": "11729",
-    "position": "RB",
-    "status": "Active",
-    "team": "DET",
-    "years_exp": 2
-  },
   "11739": {
     "age": 25,
     "birth_date": "2001-07-28",
@@ -1447,6 +1431,22 @@
     "position": "LB",
     "status": "Active",
     "team": "CIN",
+    "years_exp": 1
+  },
+  "12787": {
+    "age": 25,
+    "birth_date": "2001-06-09",
+    "fantasy_positions": [
+      "RB"
+    ],
+    "first_name": "Josh",
+    "full_name": "Josh Williams",
+    "gsis_id": null,
+    "last_name": "Williams",
+    "player_id": "12787",
+    "position": "RB",
+    "status": "Active",
+    "team": "TB",
     "years_exp": 1
   },
   "13269": {
@@ -2796,7 +2796,7 @@
     "last_name": "Hendrickson",
     "player_id": "4135",
     "position": "DE",
-    "status": "Active",
+    "status": "Inactive",
     "team": "BAL",
     "years_exp": 9
   },
@@ -4323,7 +4323,7 @@
     "last_name": "Willis",
     "player_id": "8161",
     "position": "QB",
-    "status": "Inactive",
+    "status": "Active",
     "team": "MIA",
     "years_exp": 4
   },
