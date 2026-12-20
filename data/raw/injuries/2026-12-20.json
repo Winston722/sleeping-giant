@@ -1079,7 +1079,7 @@
    ],
    "full_name": "Joe Milton",
    "gsis_id": null,
-   "injury_body_part": "Undisclosed",
+   "injury_body_part": "Ankle",
    "injury_notes": null,
    "injury_start_date": null,
    "injury_status": "Questionable",
@@ -1123,6 +1123,23 @@
    "practice_participation": null,
    "status": "Active",
    "team": "NE"
+  },
+  {
+   "fantasy_positions": [
+    "RB"
+   ],
+   "full_name": "Will Shipley",
+   "gsis_id": null,
+   "injury_body_part": "Oblique",
+   "injury_notes": null,
+   "injury_start_date": null,
+   "injury_status": "Questionable",
+   "player_id": "11577",
+   "position": "RB",
+   "practice_description": null,
+   "practice_participation": null,
+   "status": "Active",
+   "team": "PHI"
   },
   {
    "fantasy_positions": [
@@ -12038,6 +12055,23 @@
    "practice_participation": null,
    "status": "Inactive",
    "team": "WAS"
+  },
+  {
+   "fantasy_positions": [
+    "DB"
+   ],
+   "full_name": "Kyler Gordon",
+   "gsis_id": null,
+   "injury_body_part": "Hamstring",
+   "injury_notes": null,
+   "injury_start_date": null,
+   "injury_status": "Out",
+   "player_id": "8365",
+   "position": "DB",
+   "practice_description": null,
+   "practice_participation": null,
+   "status": "Active",
+   "team": "CHI"
   },
   {
    "fantasy_positions": [

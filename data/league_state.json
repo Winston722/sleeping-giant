@@ -29,7 +29,6 @@
     "11584",
     "11586",
     "11604",
-    "11610",
     "11620",
     "11624",
     "11628",
@@ -93,6 +92,7 @@
     "12622",
     "12646",
     "12787",
+    "12978",
     "13269",
     "13272",
     "13274",
@@ -465,12 +465,6 @@
       "gsis_id": null,
       "name": "Brock Bowers",
       "position": "TE"
-    },
-    {
-      "id": "11610",
-      "gsis_id": null,
-      "name": "Malik Washington",
-      "position": "WR"
     },
     {
       "id": "11620",
@@ -849,6 +843,12 @@
       "gsis_id": null,
       "name": "Josh Williams",
       "position": "RB"
+    },
+    {
+      "id": "12978",
+      "gsis_id": null,
+      "name": "Elijah Ponder",
+      "position": "DE"
     },
     {
       "id": "13269",
