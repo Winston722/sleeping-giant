@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-18",
+  "as_of": "2026-12-20",
   "id_type": "sleeper",
   "num_teams": 8,
   "rostered_player_ids": [
@@ -29,7 +29,6 @@
     "11584",
     "11586",
     "11604",
-    "11610",
     "11620",
     "11624",
     "11628",
@@ -48,7 +47,6 @@
     "11685",
     "11705",
     "11727",
-    "11729",
     "11739",
     "11760",
     "11783",
@@ -93,6 +91,8 @@
     "12617",
     "12622",
     "12646",
+    "12787",
+    "12978",
     "13269",
     "13272",
     "13274",
@@ -467,12 +467,6 @@
       "position": "TE"
     },
     {
-      "id": "11610",
-      "gsis_id": null,
-      "name": "Malik Washington",
-      "position": "WR"
-    },
-    {
       "id": "11620",
       "gsis_id": null,
       "name": "Rome Odunze",
@@ -579,12 +573,6 @@
       "gsis_id": null,
       "name": "Payton Wilson",
       "position": "LB"
-    },
-    {
-      "id": "11729",
-      "gsis_id": null,
-      "name": "Sione Vaki",
-      "position": "RB"
     },
     {
       "id": "11739",
@@ -849,6 +837,18 @@
       "gsis_id": null,
       "name": "Barrett Carter",
       "position": "LB"
+    },
+    {
+      "id": "12787",
+      "gsis_id": null,
+      "name": "Josh Williams",
+      "position": "RB"
+    },
+    {
+      "id": "12978",
+      "gsis_id": null,
+      "name": "Elijah Ponder",
+      "position": "DE"
     },
     {
       "id": "13269",
