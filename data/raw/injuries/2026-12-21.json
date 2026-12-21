@@ -1111,6 +1111,23 @@
    "fantasy_positions": [
     "DB"
    ],
+   "full_name": "Christian Izien",
+   "gsis_id": null,
+   "injury_body_part": "Quadriceps",
+   "injury_notes": null,
+   "injury_start_date": null,
+   "injury_status": "Questionable",
+   "player_id": "11427",
+   "position": "DB",
+   "practice_description": null,
+   "practice_participation": null,
+   "status": "Active",
+   "team": "DET"
+  },
+  {
+   "fantasy_positions": [
+    "DB"
+   ],
    "full_name": "Kaevon Merriweather",
    "gsis_id": null,
    "injury_body_part": "Foot",
@@ -8949,6 +8966,23 @@
   },
   {
    "fantasy_positions": [
+    "QB"
+   ],
+   "full_name": "Mason Rudolph",
+   "gsis_id": "00-0034771",
+   "injury_body_part": "Hamstring",
+   "injury_notes": null,
+   "injury_start_date": null,
+   "injury_status": "Questionable",
+   "player_id": "4972",
+   "position": "QB",
+   "practice_description": null,
+   "practice_participation": null,
+   "status": "Active",
+   "team": "PIT"
+  },
+  {
+   "fantasy_positions": [
     "DL"
    ],
    "full_name": "Daron Payne",
@@ -12434,6 +12468,23 @@
    "practice_participation": null,
    "status": "Inactive",
    "team": "CAR"
+  },
+  {
+   "fantasy_positions": [
+    "WR"
+   ],
+   "full_name": "Amon-Ra St. Brown",
+   "gsis_id": null,
+   "injury_body_part": "Ribs",
+   "injury_notes": null,
+   "injury_start_date": null,
+   "injury_status": "Out",
+   "player_id": "7547",
+   "position": "WR",
+   "practice_description": null,
+   "practice_participation": null,
+   "status": "Active",
+   "team": "DET"
   },
   {
    "fantasy_positions": [

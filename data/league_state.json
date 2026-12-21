@@ -275,7 +275,6 @@
     "8167",
     "8183",
     "8205",
-    "8210",
     "8228",
     "8266",
     "8267",
@@ -1941,12 +1940,6 @@
       "gsis_id": null,
       "name": "Isiah Pacheco",
       "position": "RB"
-    },
-    {
-      "id": "8210",
-      "gsis_id": null,
-      "name": "Chig Okonkwo",
-      "position": "TE"
     },
     {
       "id": "8228",
