@@ -2876,7 +2876,7 @@
     "last_name": "Barkley",
     "player_id": "4866",
     "position": "RB",
-    "status": "Active",
+    "status": "Inactive",
     "team": "PHI",
     "years_exp": 8
   },
@@ -2990,22 +2990,6 @@
     "position": "QB",
     "status": "Active",
     "team": "BUF",
-    "years_exp": 8
-  },
-  "5001": {
-    "age": 30,
-    "birth_date": "1996-07-11",
-    "fantasy_positions": [
-      "TE"
-    ],
-    "first_name": "Dalton",
-    "full_name": "Dalton Schultz",
-    "gsis_id": "00-0034383",
-    "last_name": "Schultz",
-    "player_id": "5001",
-    "position": "TE",
-    "status": "Active",
-    "team": "HOU",
     "years_exp": 8
   },
   "5012": {

@@ -189,7 +189,6 @@
     "4971",
     "4983",
     "4984",
-    "5001",
     "5012",
     "5017",
     "5022",
@@ -1427,12 +1426,6 @@
       "position": "QB"
     },
     {
-      "id": "5001",
-      "gsis_id": "00-0034383",
-      "name": "Dalton Schultz",
-      "position": "TE"
-    },
-    {
       "id": "5012",
       "gsis_id": "00-0034753",
       "name": "Mark Andrews",
@@ -2141,5 +2134,5 @@
       "position": "WR"
     }
   ],
-  "_gsis_resolved": 63
+  "_gsis_resolved": 62
 }
