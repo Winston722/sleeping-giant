@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-22",
+  "as_of": "2026-12-23",
   "id_type": "sleeper",
   "num_teams": 8,
   "rostered_player_ids": [
@@ -19,6 +19,7 @@
     "10927",
     "10936",
     "10940",
+    "11435",
     "11559",
     "11560",
     "11563",
@@ -85,7 +86,6 @@
     "12571",
     "12574",
     "12578",
-    "12591",
     "12597",
     "12605",
     "12617",
@@ -123,6 +123,7 @@
     "13341",
     "13345",
     "13346",
+    "13349",
     "13359",
     "13360",
     "13363",
@@ -208,7 +209,6 @@
     "5872",
     "5876",
     "5892",
-    "5908",
     "5912",
     "5927",
     "5947",
@@ -252,6 +252,7 @@
     "7648",
     "7659",
     "7672",
+    "7694",
     "7726",
     "7841",
     "7970",
@@ -274,7 +275,6 @@
     "8161",
     "8167",
     "8183",
-    "8205",
     "8228",
     "8266",
     "8267",
@@ -291,6 +291,7 @@
     "8408",
     "9221",
     "9224",
+    "9225",
     "9226",
     "9228",
     "9229",
@@ -404,6 +405,12 @@
       "gsis_id": null,
       "name": "Nick Herbig",
       "position": "LB"
+    },
+    {
+      "id": "11435",
+      "gsis_id": null,
+      "name": "Emanuel Wilson",
+      "position": "RB"
     },
     {
       "id": "11559",
@@ -802,12 +809,6 @@
       "position": "LB"
     },
     {
-      "id": "12591",
-      "gsis_id": null,
-      "name": "Xavier Watts",
-      "position": "DB"
-    },
-    {
       "id": "12597",
       "gsis_id": null,
       "name": "Nick Emmanwori",
@@ -1028,6 +1029,12 @@
       "gsis_id": null,
       "name": "Denzel Boston",
       "position": "WR"
+    },
+    {
+      "id": "13349",
+      "gsis_id": null,
+      "name": "Eli Stowers",
+      "position": "TE"
     },
     {
       "id": "13359",
@@ -1540,12 +1547,6 @@
       "position": "RB"
     },
     {
-      "id": "5908",
-      "gsis_id": " 00-0035632",
-      "name": "Amani Hooker",
-      "position": "DB"
-    },
-    {
       "id": "5912",
       "gsis_id": " 00-0035402",
       "name": "Carl Granderson",
@@ -1804,6 +1805,12 @@
       "position": "LB"
     },
     {
+      "id": "7694",
+      "gsis_id": null,
+      "name": "Tommy Tremble",
+      "position": "TE"
+    },
+    {
       "id": "7726",
       "gsis_id": null,
       "name": "Derrick Barnes",
@@ -1936,12 +1943,6 @@
       "position": "QB"
     },
     {
-      "id": "8205",
-      "gsis_id": null,
-      "name": "Isiah Pacheco",
-      "position": "RB"
-    },
-    {
       "id": "8228",
       "gsis_id": null,
       "name": "Jaylen Warren",
@@ -2035,6 +2036,12 @@
       "id": "9224",
       "gsis_id": null,
       "name": "Chase Brown",
+      "position": "RB"
+    },
+    {
+      "id": "9225",
+      "gsis_id": null,
+      "name": "Tank Bigsby",
       "position": "RB"
     },
     {
@@ -2134,5 +2141,5 @@
       "position": "WR"
     }
   ],
-  "_gsis_resolved": 64
+  "_gsis_resolved": 63
 }
