@@ -283,12 +283,12 @@
    "injury_body_part": "Lower Leg",
    "injury_notes": null,
    "injury_start_date": null,
-   "injury_status": "Questionable",
+   "injury_status": "IR",
    "player_id": "10901",
    "position": "NT",
    "practice_description": null,
    "practice_participation": null,
-   "status": "Active",
+   "status": "Inactive",
    "team": "PIT"
   },
   {
@@ -369,7 +369,7 @@
    "injury_body_part": "Pectoral",
    "injury_notes": null,
    "injury_start_date": null,
-   "injury_status": "Questionable",
+   "injury_status": "Out",
    "player_id": "10925",
    "position": "DL",
    "practice_description": null,
@@ -1202,7 +1202,7 @@
    "injury_body_part": "Personal",
    "injury_notes": null,
    "injury_start_date": null,
-   "injury_status": "Questionable",
+   "injury_status": "Doubtful",
    "player_id": "11584",
    "position": "RB",
    "practice_description": null,
@@ -1791,23 +1791,6 @@
   },
   {
    "fantasy_positions": [
-    "DL"
-   ],
-   "full_name": "Austin Booker",
-   "gsis_id": null,
-   "injury_body_part": "Oblique",
-   "injury_notes": null,
-   "injury_start_date": null,
-   "injury_status": "Questionable",
-   "player_id": "11760",
-   "position": "DL",
-   "practice_description": null,
-   "practice_participation": null,
-   "status": "Active",
-   "team": "CHI"
-  },
-  {
-   "fantasy_positions": [
     "LB"
    ],
    "full_name": "JD Bertrand",
@@ -2274,12 +2257,12 @@
    "injury_body_part": "Ankle",
    "injury_notes": "Fracture",
    "injury_start_date": null,
-   "injury_status": "Out",
+   "injury_status": "IR",
    "player_id": "11994",
    "position": "WR",
    "practice_description": null,
    "practice_participation": null,
-   "status": "Active",
+   "status": "Inactive",
    "team": "TB"
   },
   {
@@ -2830,23 +2813,6 @@
    "fantasy_positions": [
     "TE"
    ],
-   "full_name": "Colston Loveland",
-   "gsis_id": null,
-   "injury_body_part": "Knee - MCL",
-   "injury_notes": "Sprain",
-   "injury_start_date": null,
-   "injury_status": "Questionable",
-   "player_id": "12517",
-   "position": "TE",
-   "practice_description": null,
-   "practice_participation": null,
-   "status": "Active",
-   "team": "CHI"
-  },
-  {
-   "fantasy_positions": [
-    "TE"
-   ],
    "full_name": "Elijah Arroyo",
    "gsis_id": null,
    "injury_body_part": "Shoulder",
@@ -3227,7 +3193,7 @@
    "injury_body_part": "Ankle",
    "injury_notes": null,
    "injury_start_date": null,
-   "injury_status": "Questionable",
+   "injury_status": "Doubtful",
    "player_id": "12598",
    "position": "OL",
    "practice_description": null,
@@ -5485,9 +5451,9 @@
    "full_name": "Jayden Williams",
    "gsis_id": null,
    "injury_body_part": "Knee",
-   "injury_notes": null,
+   "injury_notes": "Surgery",
    "injury_start_date": null,
-   "injury_status": "Out",
+   "injury_status": "IR",
    "player_id": "13581",
    "position": "OL",
    "practice_description": null,
@@ -6648,7 +6614,7 @@
    "practice_description": null,
    "practice_participation": null,
    "status": "Active",
-   "team": "DET"
+   "team": null
   },
   {
    "fantasy_positions": [
@@ -7540,6 +7506,23 @@
    "practice_participation": null,
    "status": "Inactive",
    "team": "NYG"
+  },
+  {
+   "fantasy_positions": [
+    "DL"
+   ],
+   "full_name": "Vita Vea",
+   "gsis_id": "00-0034773",
+   "injury_body_part": "Undisclosed",
+   "injury_notes": null,
+   "injury_start_date": null,
+   "injury_status": "IR",
+   "player_id": "4969",
+   "position": "DT",
+   "practice_description": null,
+   "practice_participation": null,
+   "status": "Inactive",
+   "team": "TB"
   },
   {
    "fantasy_positions": [
@@ -8657,7 +8640,7 @@
    "injury_body_part": "Knee",
    "injury_notes": null,
    "injury_start_date": null,
-   "injury_status": "Out",
+   "injury_status": "IR",
    "player_id": "5861",
    "position": "DE",
    "practice_description": null,
@@ -9088,7 +9071,7 @@
    "injury_body_part": "Knee",
    "injury_notes": null,
    "injury_start_date": null,
-   "injury_status": "Out",
+   "injury_status": "IR",
    "player_id": "6084",
    "position": "G",
    "practice_description": null,
@@ -9386,23 +9369,6 @@
    "practice_participation": null,
    "status": "Active",
    "team": null
-  },
-  {
-   "fantasy_positions": [
-    "DB"
-   ],
-   "full_name": "Cam Lewis",
-   "gsis_id": " 00-0035357",
-   "injury_body_part": "Ankle",
-   "injury_notes": "Sprain",
-   "injury_start_date": null,
-   "injury_status": "Questionable",
-   "player_id": "6314",
-   "position": "CB",
-   "practice_description": null,
-   "practice_participation": null,
-   "status": "Active",
-   "team": "CHI"
   },
   {
    "fantasy_positions": [
@@ -9894,12 +9860,12 @@
    "injury_body_part": "Knee",
    "injury_notes": "Soreness",
    "injury_start_date": null,
-   "injury_status": "Questionable",
+   "injury_status": "IR",
    "player_id": "6793",
    "position": "T",
    "practice_description": null,
    "practice_participation": null,
-   "status": "Active",
+   "status": "Inactive",
    "team": "TB"
   },
   {
@@ -10231,23 +10197,6 @@
   },
   {
    "fantasy_positions": [
-    "OL"
-   ],
-   "full_name": "Jonah Jackson",
-   "gsis_id": null,
-   "injury_body_part": "Ankle",
-   "injury_notes": null,
-   "injury_start_date": null,
-   "injury_status": "Questionable",
-   "player_id": "6952",
-   "position": "G",
-   "practice_description": null,
-   "practice_participation": null,
-   "status": "Active",
-   "team": "CHI"
-  },
-  {
-   "fantasy_positions": [
     "LB"
    ],
    "full_name": "Qaadir Sheppard",
@@ -10400,6 +10349,23 @@
    "practice_participation": null,
    "status": "Inactive",
    "team": null
+  },
+  {
+   "fantasy_positions": [
+    "OL"
+   ],
+   "full_name": "Damien Lewis",
+   "gsis_id": null,
+   "injury_body_part": "Ankle",
+   "injury_notes": null,
+   "injury_start_date": null,
+   "injury_status": "Questionable",
+   "player_id": "7003",
+   "position": "G",
+   "practice_description": null,
+   "practice_participation": null,
+   "status": "Active",
+   "team": "CAR"
   },
   {
    "fantasy_positions": [
@@ -10801,7 +10767,7 @@
    "injury_body_part": "Wrist",
    "injury_notes": null,
    "injury_start_date": null,
-   "injury_status": "Questionable",
+   "injury_status": "Doubtful",
    "player_id": "7204",
    "position": "RB",
    "practice_description": null,
@@ -10995,6 +10961,23 @@
    "practice_participation": null,
    "status": "Active",
    "team": "DET"
+  },
+  {
+   "fantasy_positions": [
+    "TE"
+   ],
+   "full_name": "Kyle Pitts Sr.",
+   "gsis_id": null,
+   "injury_body_part": "Foot",
+   "injury_notes": null,
+   "injury_start_date": null,
+   "injury_status": "Questionable",
+   "player_id": "7553",
+   "position": "TE",
+   "practice_description": null,
+   "practice_participation": null,
+   "status": "Active",
+   "team": "ATL"
   },
   {
    "fantasy_positions": [
@@ -11220,6 +11203,23 @@
    "practice_participation": null,
    "status": "Inactive",
    "team": "DET"
+  },
+  {
+   "fantasy_positions": [
+    "OL"
+   ],
+   "full_name": "Creed Humphrey",
+   "gsis_id": null,
+   "injury_body_part": "Undisclosed",
+   "injury_notes": null,
+   "injury_start_date": null,
+   "injury_status": "Questionable",
+   "player_id": "7644",
+   "position": "OL",
+   "practice_description": null,
+   "practice_participation": null,
+   "status": "Active",
+   "team": "KC"
   },
   {
    "fantasy_positions": [
@@ -11864,14 +11864,14 @@
    "full_name": "Jake Ferguson",
    "gsis_id": null,
    "injury_body_part": "Knee - MCL",
-   "injury_notes": "Sprain",
+   "injury_notes": "Surgery",
    "injury_start_date": null,
-   "injury_status": "Questionable",
+   "injury_status": "IR",
    "player_id": "8110",
    "position": "TE",
    "practice_description": null,
    "practice_participation": null,
-   "status": "Active",
+   "status": "Inactive",
    "team": "DAL"
   },
   {
