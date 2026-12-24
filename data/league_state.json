@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-23",
+  "as_of": "2026-12-24",
   "id_type": "sleeper",
   "num_teams": 8,
   "rostered_player_ids": [
@@ -60,6 +60,7 @@
     "12490",
     "12492",
     "12495",
+    "12499",
     "12501",
     "12502",
     "12504",
@@ -157,13 +158,14 @@
     "13455",
     "13458",
     "13477",
+    "13485",
     "13533",
+    "13670",
     "1373",
     "1466",
     "1479",
     "2133",
     "2216",
-    "2393",
     "2449",
     "2617",
     "3163",
@@ -254,7 +256,6 @@
     "7694",
     "7726",
     "7841",
-    "7970",
     "8110",
     "8112",
     "8126",
@@ -650,6 +651,12 @@
       "gsis_id": null,
       "name": "Ollie Gordon II",
       "position": "RB"
+    },
+    {
+      "id": "12499",
+      "gsis_id": null,
+      "name": "Elic Ayomanor",
+      "position": "WR"
     },
     {
       "id": "12501",
@@ -1234,9 +1241,21 @@
       "position": "WR"
     },
     {
+      "id": "13485",
+      "gsis_id": null,
+      "name": "Will Lee III",
+      "position": "CB"
+    },
+    {
       "id": "13533",
       "gsis_id": null,
       "name": "Barion Brown",
+      "position": "WR"
+    },
+    {
+      "id": "13670",
+      "gsis_id": null,
+      "name": "Harrison Wallace III",
       "position": "WR"
     },
     {
@@ -1268,12 +1287,6 @@
       "gsis_id": "00-0031408",
       "name": "Mike Evans",
       "position": "WR"
-    },
-    {
-      "id": "2393",
-      "gsis_id": "00-0031565",
-      "name": "Danielle Hunter",
-      "position": "DE"
     },
     {
       "id": "2449",
@@ -1816,12 +1829,6 @@
       "position": "LB"
     },
     {
-      "id": "7970",
-      "gsis_id": null,
-      "name": "Ar'Darius Washington",
-      "position": "DB"
-    },
-    {
       "id": "8110",
       "gsis_id": null,
       "name": "Jake Ferguson",
@@ -2134,5 +2141,5 @@
       "position": "WR"
     }
   ],
-  "_gsis_resolved": 62
+  "_gsis_resolved": 61
 }

@@ -917,6 +917,22 @@
     "team": "MIA",
     "years_exp": 1
   },
+  "12499": {
+    "age": 23,
+    "birth_date": "2003-06-03",
+    "fantasy_positions": [
+      "WR"
+    ],
+    "first_name": "Elic",
+    "full_name": "Elic Ayomanor",
+    "gsis_id": null,
+    "last_name": "Ayomanor",
+    "player_id": "12499",
+    "position": "WR",
+    "status": "Active",
+    "team": "TEN",
+    "years_exp": 1
+  },
   "12501": {
     "age": 23,
     "birth_date": "2003-08-01",
@@ -1621,7 +1637,7 @@
     "last_name": "Love",
     "player_id": "13287",
     "position": "RB",
-    "status": "Inactive",
+    "status": "Active",
     "team": "ARI",
     "years_exp": 0
   },
@@ -2478,6 +2494,22 @@
     "team": "CIN",
     "years_exp": 0
   },
+  "13485": {
+    "age": 23,
+    "birth_date": "2003-09-09",
+    "fantasy_positions": [
+      "DB"
+    ],
+    "first_name": "Will",
+    "full_name": "Will Lee III",
+    "gsis_id": null,
+    "last_name": "Lee III",
+    "player_id": "13485",
+    "position": "CB",
+    "status": "Active",
+    "team": "CAR",
+    "years_exp": 0
+  },
   "13533": {
     "age": 23,
     "birth_date": "2003-12-12",
@@ -2492,6 +2524,22 @@
     "position": "WR",
     "status": "Active",
     "team": "NO",
+    "years_exp": 0
+  },
+  "13670": {
+    "age": 23,
+    "birth_date": "2003-04-23",
+    "fantasy_positions": [
+      "WR"
+    ],
+    "first_name": "Harrison",
+    "full_name": "Harrison Wallace III",
+    "gsis_id": null,
+    "last_name": "Wallace III",
+    "player_id": "13670",
+    "position": "WR",
+    "status": "Active",
+    "team": "ARI",
     "years_exp": 0
   },
   "1373": {
@@ -2543,7 +2591,7 @@
     "years_exp": 13
   },
   "2133": {
-    "age": 33,
+    "age": 34,
     "birth_date": "1992-12-24",
     "fantasy_positions": [
       "WR"
@@ -2573,23 +2621,6 @@
     "status": "Active",
     "team": "SF",
     "years_exp": 12
-  },
-  "2393": {
-    "age": 32,
-    "birth_date": "1994-10-29",
-    "fantasy_positions": [
-      "DL",
-      "LB"
-    ],
-    "first_name": "Danielle",
-    "full_name": "Danielle Hunter",
-    "gsis_id": "00-0031565",
-    "last_name": "Hunter",
-    "player_id": "2393",
-    "position": "DE",
-    "status": "Active",
-    "team": "HOU",
-    "years_exp": 11
   },
   "2449": {
     "age": 33,
@@ -4037,22 +4068,6 @@
     "position": "LB",
     "status": "Active",
     "team": "NYJ",
-    "years_exp": 5
-  },
-  "7970": {
-    "age": 27,
-    "birth_date": "1999-11-02",
-    "fantasy_positions": [
-      "DB"
-    ],
-    "first_name": "Ar'Darius",
-    "full_name": "Ar'Darius Washington",
-    "gsis_id": null,
-    "last_name": "Washington",
-    "player_id": "7970",
-    "position": "DB",
-    "status": "Active",
-    "team": "NYG",
     "years_exp": 5
   },
   "8110": {
