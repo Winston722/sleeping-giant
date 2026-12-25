@@ -2734,6 +2734,22 @@
     "team": "LAR",
     "years_exp": 9
   },
+  "4018": {
+    "age": 30,
+    "birth_date": "1996-07-24",
+    "fantasy_positions": [
+      "RB"
+    ],
+    "first_name": "Joe",
+    "full_name": "Joe Mixon",
+    "gsis_id": "00-0033897",
+    "last_name": "Mixon",
+    "player_id": "4018",
+    "position": "RB",
+    "status": "Active",
+    "team": "SEA",
+    "years_exp": 9
+  },
   "4034": {
     "age": 30,
     "birth_date": "1996-06-07",
@@ -4583,22 +4599,6 @@
     "position": "DB",
     "status": "Active",
     "team": "NYJ",
-    "years_exp": 4
-  },
-  "8408": {
-    "age": 27,
-    "birth_date": "1999-05-24",
-    "fantasy_positions": [
-      "RB"
-    ],
-    "first_name": "Jordan",
-    "full_name": "Jordan Mason",
-    "gsis_id": null,
-    "last_name": "Mason",
-    "player_id": "8408",
-    "position": "RB",
-    "status": "Active",
-    "team": "MIN",
     "years_exp": 4
   },
   "9221": {

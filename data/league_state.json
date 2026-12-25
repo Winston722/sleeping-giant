@@ -173,6 +173,7 @@
     "3198",
     "3294",
     "3973",
+    "4018",
     "4034",
     "4035",
     "4037",
@@ -288,7 +289,6 @@
     "8364",
     "8385",
     "8395",
-    "8408",
     "9221",
     "9224",
     "9225",
@@ -1331,6 +1331,12 @@
       "position": "DE"
     },
     {
+      "id": "4018",
+      "gsis_id": "00-0033897",
+      "name": "Joe Mixon",
+      "position": "RB"
+    },
+    {
       "id": "4034",
       "gsis_id": "00-0033280",
       "name": "Christian McCaffrey",
@@ -2021,12 +2027,6 @@
       "position": "DB"
     },
     {
-      "id": "8408",
-      "gsis_id": null,
-      "name": "Jordan Mason",
-      "position": "RB"
-    },
-    {
       "id": "9221",
       "gsis_id": null,
       "name": "Jahmyr Gibbs",
@@ -2141,5 +2141,5 @@
       "position": "WR"
     }
   ],
-  "_gsis_resolved": 61
+  "_gsis_resolved": 62
 }
