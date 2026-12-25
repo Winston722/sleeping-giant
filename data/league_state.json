@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-23",
+  "as_of": "2026-12-25",
   "id_type": "sleeper",
   "num_teams": 8,
   "rostered_player_ids": [
@@ -60,6 +60,7 @@
     "12490",
     "12492",
     "12495",
+    "12499",
     "12501",
     "12502",
     "12504",
@@ -157,13 +158,14 @@
     "13455",
     "13458",
     "13477",
+    "13485",
     "13533",
+    "13670",
     "1373",
     "1466",
     "1479",
     "2133",
     "2216",
-    "2393",
     "2449",
     "2617",
     "3163",
@@ -171,6 +173,7 @@
     "3198",
     "3294",
     "3973",
+    "4018",
     "4034",
     "4035",
     "4037",
@@ -189,7 +192,6 @@
     "4971",
     "4983",
     "4984",
-    "5001",
     "5012",
     "5017",
     "5022",
@@ -255,7 +257,6 @@
     "7694",
     "7726",
     "7841",
-    "7970",
     "8110",
     "8112",
     "8126",
@@ -288,7 +289,6 @@
     "8364",
     "8385",
     "8395",
-    "8408",
     "9221",
     "9224",
     "9225",
@@ -651,6 +651,12 @@
       "gsis_id": null,
       "name": "Ollie Gordon II",
       "position": "RB"
+    },
+    {
+      "id": "12499",
+      "gsis_id": null,
+      "name": "Elic Ayomanor",
+      "position": "WR"
     },
     {
       "id": "12501",
@@ -1235,9 +1241,21 @@
       "position": "WR"
     },
     {
+      "id": "13485",
+      "gsis_id": null,
+      "name": "Will Lee III",
+      "position": "CB"
+    },
+    {
       "id": "13533",
       "gsis_id": null,
       "name": "Barion Brown",
+      "position": "WR"
+    },
+    {
+      "id": "13670",
+      "gsis_id": null,
+      "name": "Harrison Wallace III",
       "position": "WR"
     },
     {
@@ -1269,12 +1287,6 @@
       "gsis_id": "00-0031408",
       "name": "Mike Evans",
       "position": "WR"
-    },
-    {
-      "id": "2393",
-      "gsis_id": "00-0031565",
-      "name": "Danielle Hunter",
-      "position": "DE"
     },
     {
       "id": "2449",
@@ -1317,6 +1329,12 @@
       "gsis_id": "00-0033868",
       "name": "Myles Garrett",
       "position": "DE"
+    },
+    {
+      "id": "4018",
+      "gsis_id": "00-0033897",
+      "name": "Joe Mixon",
+      "position": "RB"
     },
     {
       "id": "4034",
@@ -1425,12 +1443,6 @@
       "gsis_id": "00-0034857",
       "name": "Josh Allen",
       "position": "QB"
-    },
-    {
-      "id": "5001",
-      "gsis_id": "00-0034383",
-      "name": "Dalton Schultz",
-      "position": "TE"
     },
     {
       "id": "5012",
@@ -1823,12 +1835,6 @@
       "position": "LB"
     },
     {
-      "id": "7970",
-      "gsis_id": null,
-      "name": "Ar'Darius Washington",
-      "position": "DB"
-    },
-    {
       "id": "8110",
       "gsis_id": null,
       "name": "Jake Ferguson",
@@ -2021,12 +2027,6 @@
       "position": "DB"
     },
     {
-      "id": "8408",
-      "gsis_id": null,
-      "name": "Jordan Mason",
-      "position": "RB"
-    },
-    {
       "id": "9221",
       "gsis_id": null,
       "name": "Jahmyr Gibbs",
@@ -2141,5 +2141,5 @@
       "position": "WR"
     }
   ],
-  "_gsis_resolved": 63
+  "_gsis_resolved": 62
 }
