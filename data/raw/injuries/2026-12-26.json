@@ -105,6 +105,23 @@
   },
   {
    "fantasy_positions": [
+    "TE"
+   ],
+   "full_name": "Dalton Kincaid",
+   "gsis_id": null,
+   "injury_body_part": "Leg",
+   "injury_notes": null,
+   "injury_start_date": null,
+   "injury_status": "Questionable",
+   "player_id": "10236",
+   "position": "TE",
+   "practice_description": null,
+   "practice_participation": null,
+   "status": "Active",
+   "team": "BUF"
+  },
+  {
+   "fantasy_positions": [
     "OG",
     "OL"
    ],
@@ -6348,23 +6365,6 @@
   },
   {
    "fantasy_positions": [
-    "K"
-   ],
-   "full_name": "Chris Boswell",
-   "gsis_id": "00-0031136",
-   "injury_body_part": "Back",
-   "injury_notes": null,
-   "injury_start_date": null,
-   "injury_status": "Questionable",
-   "player_id": "1945",
-   "position": "K",
-   "practice_description": null,
-   "practice_participation": null,
-   "status": "Active",
-   "team": "PIT"
-  },
-  {
-   "fantasy_positions": [
     "QB"
    ],
    "full_name": "Derek Carr",
@@ -9239,23 +9239,6 @@
    "fantasy_positions": [
     "LB"
    ],
-   "full_name": "Quincy Williams",
-   "gsis_id": " 00-0035680",
-   "injury_body_part": "Concussion",
-   "injury_notes": null,
-   "injury_start_date": null,
-   "injury_status": "Questionable",
-   "player_id": "6214",
-   "position": "LB",
-   "practice_description": null,
-   "practice_participation": null,
-   "status": "Active",
-   "team": "CLE"
-  },
-  {
-   "fantasy_positions": [
-    "LB"
-   ],
    "full_name": "E.J. Speed",
    "gsis_id": " 00-0034987",
    "injury_body_part": "Quadriceps",
@@ -11094,7 +11077,7 @@
    "injury_body_part": "Knee",
    "injury_notes": null,
    "injury_start_date": null,
-   "injury_status": "Questionable",
+   "injury_status": "Out",
    "player_id": "7600",
    "position": "TE",
    "practice_description": null,
