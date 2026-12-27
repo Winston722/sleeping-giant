@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-25",
+  "as_of": "2026-12-27",
   "id_type": "sleeper",
   "num_teams": 8,
   "rostered_player_ids": [
@@ -92,7 +92,6 @@
     "12617",
     "12622",
     "12646",
-    "12787",
     "12978",
     "13269",
     "13272",
@@ -182,6 +181,7 @@
     "4081",
     "4135",
     "4137",
+    "4147",
     "421",
     "4217",
     "4866",
@@ -845,12 +845,6 @@
       "position": "LB"
     },
     {
-      "id": "12787",
-      "gsis_id": null,
-      "name": "Josh Williams",
-      "position": "RB"
-    },
-    {
       "id": "12978",
       "gsis_id": null,
       "name": "Elijah Ponder",
@@ -1382,6 +1376,12 @@
       "id": "4137",
       "gsis_id": "00-0033553",
       "name": "James Conner",
+      "position": "RB"
+    },
+    {
+      "id": "4147",
+      "gsis_id": "00-0033526",
+      "name": "Samaje Perine",
       "position": "RB"
     },
     {
@@ -2141,5 +2141,5 @@
       "position": "WR"
     }
   ],
-  "_gsis_resolved": 62
+  "_gsis_resolved": 63
 }

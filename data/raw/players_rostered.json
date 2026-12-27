@@ -1316,7 +1316,7 @@
     "last_name": "Green",
     "player_id": "12571",
     "position": "DL",
-    "status": "Active",
+    "status": "Inactive",
     "team": "BAL",
     "years_exp": 1
   },
@@ -1431,22 +1431,6 @@
     "position": "LB",
     "status": "Active",
     "team": "CIN",
-    "years_exp": 1
-  },
-  "12787": {
-    "age": 25,
-    "birth_date": "2001-06-09",
-    "fantasy_positions": [
-      "RB"
-    ],
-    "first_name": "Josh",
-    "full_name": "Josh Williams",
-    "gsis_id": null,
-    "last_name": "Williams",
-    "player_id": "12787",
-    "position": "RB",
-    "status": "Active",
-    "team": "TB",
     "years_exp": 1
   },
   "12978": {
@@ -2877,6 +2861,22 @@
     "position": "RB",
     "status": "Inactive",
     "team": "ARI",
+    "years_exp": 9
+  },
+  "4147": {
+    "age": 31,
+    "birth_date": "1995-09-16",
+    "fantasy_positions": [
+      "RB"
+    ],
+    "first_name": "Samaje",
+    "full_name": "Samaje Perine",
+    "gsis_id": "00-0033526",
+    "last_name": "Perine",
+    "player_id": "4147",
+    "position": "RB",
+    "status": "Active",
+    "team": "CIN",
     "years_exp": 9
   },
   "421": {
@@ -4375,7 +4375,7 @@
     "years_exp": 4
   },
   "8183": {
-    "age": 26,
+    "age": 27,
     "birth_date": "1999-12-27",
     "fantasy_positions": [
       "QB"
@@ -4698,7 +4698,7 @@
     "years_exp": 3
   },
   "9480": {
-    "age": 25,
+    "age": 26,
     "birth_date": "2000-12-27",
     "fantasy_positions": [
       "TE"
