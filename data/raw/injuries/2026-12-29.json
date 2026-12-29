@@ -15222,6 +15222,23 @@
    "fantasy_positions": [
     "RB"
    ],
+   "full_name": "Jahmyr Gibbs",
+   "gsis_id": null,
+   "injury_body_part": "Hip",
+   "injury_notes": "Bruise",
+   "injury_start_date": null,
+   "injury_status": "Questionable",
+   "player_id": "9221",
+   "position": "RB",
+   "practice_description": null,
+   "practice_participation": null,
+   "status": "Active",
+   "team": "DET"
+  },
+  {
+   "fantasy_positions": [
+    "RB"
+   ],
    "full_name": "Chase Brown",
    "gsis_id": null,
    "injury_body_part": "Ankle",
@@ -15442,5 +15459,5 @@
  ],
  "season": "2026",
  "season_type": "regular",
- "week": 16
+ "week": 17
 }
