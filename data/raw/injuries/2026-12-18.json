@@ -61,7 +61,7 @@
    "injury_body_part": "Hamstring",
    "injury_notes": null,
    "injury_start_date": null,
-   "injury_status": "Questionable",
+   "injury_status": "Out",
    "player_id": "10220",
    "position": "TE",
    "practice_description": null,
@@ -258,23 +258,6 @@
   },
   {
    "fantasy_positions": [
-    "DL"
-   ],
-   "full_name": "Gervon Dexter Sr.",
-   "gsis_id": null,
-   "injury_body_part": "Knee",
-   "injury_notes": null,
-   "injury_start_date": null,
-   "injury_status": "Questionable",
-   "player_id": "10899",
-   "position": "DL",
-   "practice_description": null,
-   "practice_participation": null,
-   "status": "Active",
-   "team": "ATL"
-  },
-  {
-   "fantasy_positions": [
     "LB"
    ],
    "full_name": "Daiyan Henley",
@@ -309,23 +292,6 @@
   },
   {
    "fantasy_positions": [
-    "DB"
-   ],
-   "full_name": "Sydney Brown",
-   "gsis_id": null,
-   "injury_body_part": "Calf",
-   "injury_notes": null,
-   "injury_start_date": null,
-   "injury_status": "Questionable",
-   "player_id": "10919",
-   "position": "DB",
-   "practice_description": null,
-   "practice_participation": null,
-   "status": "Active",
-   "team": "ATL"
-  },
-  {
-   "fantasy_positions": [
     "DL",
     "LB"
    ],
@@ -341,23 +307,6 @@
    "practice_participation": null,
    "status": "Active",
    "team": null
-  },
-  {
-   "fantasy_positions": [
-    "DL"
-   ],
-   "full_name": "Zach Harrison",
-   "gsis_id": null,
-   "injury_body_part": "Knee",
-   "injury_notes": null,
-   "injury_start_date": null,
-   "injury_status": "Questionable",
-   "player_id": "10934",
-   "position": "DE",
-   "practice_description": null,
-   "practice_participation": null,
-   "status": "Active",
-   "team": "ATL"
   },
   {
    "fantasy_positions": [
@@ -641,7 +590,7 @@
    "injury_body_part": "Knee",
    "injury_notes": null,
    "injury_start_date": null,
-   "injury_status": "Doubtful",
+   "injury_status": "Out",
    "player_id": "11009",
    "position": "DT",
    "practice_description": null,
@@ -1268,7 +1217,7 @@
    "injury_body_part": "Ankle",
    "injury_notes": null,
    "injury_start_date": null,
-   "injury_status": "Questionable",
+   "injury_status": "Out",
    "player_id": "11584",
    "position": "RB",
    "practice_description": null,
@@ -1550,23 +1499,6 @@
   },
   {
    "fantasy_positions": [
-    "K"
-   ],
-   "full_name": "Charlie Smyth",
-   "gsis_id": null,
-   "injury_body_part": "Hip",
-   "injury_notes": null,
-   "injury_start_date": null,
-   "injury_status": "Questionable",
-   "player_id": "11653",
-   "position": "K",
-   "practice_description": null,
-   "practice_participation": null,
-   "status": "Active",
-   "team": "NO"
-  },
-  {
-   "fantasy_positions": [
     "DB"
    ],
    "full_name": "Nate Wiggins",
@@ -1574,7 +1506,7 @@
    "injury_body_part": "Concussion",
    "injury_notes": null,
    "injury_start_date": null,
-   "injury_status": "Questionable",
+   "injury_status": "Out",
    "player_id": "11656",
    "position": "CB",
    "practice_description": null,
@@ -1727,7 +1659,7 @@
    "injury_body_part": "Concussion",
    "injury_notes": null,
    "injury_start_date": null,
-   "injury_status": "Questionable",
+   "injury_status": "Out",
    "player_id": "11692",
    "position": "DT",
    "practice_description": null,
@@ -1769,23 +1701,6 @@
    "practice_participation": null,
    "status": "Inactive",
    "team": "PHI"
-  },
-  {
-   "fantasy_positions": [
-    "DB"
-   ],
-   "full_name": "Tykee Smith",
-   "gsis_id": null,
-   "injury_body_part": "Ankle",
-   "injury_notes": null,
-   "injury_start_date": null,
-   "injury_status": "Questionable",
-   "player_id": "11705",
-   "position": "DB",
-   "practice_description": null,
-   "practice_participation": null,
-   "status": "Active",
-   "team": "TB"
   },
   {
    "fantasy_positions": [
@@ -1905,23 +1820,6 @@
    "practice_participation": null,
    "status": "Inactive",
    "team": "PIT"
-  },
-  {
-   "fantasy_positions": [
-    "DL"
-   ],
-   "full_name": "Brandon Dorlus",
-   "gsis_id": null,
-   "injury_body_part": "Illness",
-   "injury_notes": null,
-   "injury_start_date": null,
-   "injury_status": "Questionable",
-   "player_id": "11740",
-   "position": "DE",
-   "practice_description": null,
-   "practice_participation": null,
-   "status": "Active",
-   "team": "ATL"
   },
   {
    "fantasy_positions": [
@@ -2663,7 +2561,7 @@
    "injury_body_part": "Hamstring",
    "injury_notes": null,
    "injury_start_date": null,
-   "injury_status": "Questionable",
+   "injury_status": "Out",
    "player_id": "12132",
    "position": "DB",
    "practice_description": null,
@@ -2680,7 +2578,7 @@
    "injury_body_part": "Knee - MCL",
    "injury_notes": "Sprain",
    "injury_start_date": null,
-   "injury_status": "Doubtful",
+   "injury_status": "Out",
    "player_id": "12140",
    "position": "LB",
    "practice_description": null,
@@ -3054,7 +2952,7 @@
    "injury_body_part": "Concussion",
    "injury_notes": null,
    "injury_start_date": null,
-   "injury_status": "Questionable",
+   "injury_status": "Out",
    "player_id": "12512",
    "position": "RB",
    "practice_description": null,
@@ -3300,23 +3198,6 @@
    "practice_participation": null,
    "status": "Inactive",
    "team": "ATL"
-  },
-  {
-   "fantasy_positions": [
-    "OL"
-   ],
-   "full_name": "Kelvin Banks Jr.",
-   "gsis_id": null,
-   "injury_body_part": "Toe",
-   "injury_notes": null,
-   "injury_start_date": null,
-   "injury_status": "Questionable",
-   "player_id": "12569",
-   "position": "OL",
-   "practice_description": null,
-   "practice_participation": null,
-   "status": "Active",
-   "team": "NO"
   },
   {
    "fantasy_positions": [
@@ -3576,23 +3457,6 @@
   },
   {
    "fantasy_positions": [
-    "DB"
-   ],
-   "full_name": "Quincy Riley",
-   "gsis_id": null,
-   "injury_body_part": "Back",
-   "injury_notes": null,
-   "injury_start_date": null,
-   "injury_status": "Questionable",
-   "player_id": "12638",
-   "position": "CB",
-   "practice_description": null,
-   "practice_participation": null,
-   "status": "Active",
-   "team": "NO"
-  },
-  {
-   "fantasy_positions": [
     "WR"
    ],
    "full_name": "Jaylin Lane",
@@ -3617,7 +3481,7 @@
    "injury_body_part": "Hamstring",
    "injury_notes": null,
    "injury_start_date": null,
-   "injury_status": "Questionable",
+   "injury_status": "Out",
    "player_id": "12647",
    "position": "DB",
    "practice_description": null,
@@ -4224,23 +4088,6 @@
    "fantasy_positions": [
     "WR"
    ],
-   "full_name": "Beaux Collins",
-   "gsis_id": null,
-   "injury_body_part": "Concussion",
-   "injury_notes": null,
-   "injury_start_date": null,
-   "injury_status": "Questionable",
-   "player_id": "12889",
-   "position": "WR",
-   "practice_description": null,
-   "practice_participation": null,
-   "status": "Active",
-   "team": "ATL"
-  },
-  {
-   "fantasy_positions": [
-    "WR"
-   ],
    "full_name": "Da'Quan Felton",
    "gsis_id": null,
    "injury_body_part": "Undisclosed",
@@ -4494,23 +4341,6 @@
   },
   {
    "fantasy_positions": [
-    "WR"
-   ],
-   "full_name": "Myles Price",
-   "gsis_id": null,
-   "injury_body_part": "Groin",
-   "injury_notes": null,
-   "injury_start_date": null,
-   "injury_status": "Questionable",
-   "player_id": "13075",
-   "position": "WR",
-   "practice_description": null,
-   "practice_participation": null,
-   "status": "Active",
-   "team": "MIN"
-  },
-  {
-   "fantasy_positions": [
     "DB"
    ],
    "full_name": "Melvin Smith Jr.",
@@ -4637,7 +4467,7 @@
    "injury_body_part": "Concussion",
    "injury_notes": null,
    "injury_start_date": null,
-   "injury_status": "Questionable",
+   "injury_status": "Out",
    "player_id": "13172",
    "position": "CB",
    "practice_description": null,
@@ -4899,23 +4729,6 @@
    "practice_participation": null,
    "status": "Inactive",
    "team": "LAR"
-  },
-  {
-   "fantasy_positions": [
-    "WR"
-   ],
-   "full_name": "Zachariah Branch",
-   "gsis_id": null,
-   "injury_body_part": "Hamstring",
-   "injury_notes": null,
-   "injury_start_date": null,
-   "injury_status": "Questionable",
-   "player_id": "13320",
-   "position": "WR",
-   "practice_description": null,
-   "practice_participation": null,
-   "status": "Active",
-   "team": "ATL"
   },
   {
    "fantasy_positions": [
@@ -5311,6 +5124,23 @@
   },
   {
    "fantasy_positions": [
+    "RB"
+   ],
+   "full_name": "Jaydn Ott",
+   "gsis_id": null,
+   "injury_body_part": "Illness",
+   "injury_notes": null,
+   "injury_start_date": null,
+   "injury_status": "Questionable",
+   "player_id": "13419",
+   "position": "RB",
+   "practice_description": null,
+   "practice_participation": null,
+   "status": "Active",
+   "team": "KC"
+  },
+  {
+   "fantasy_positions": [
     "TE"
    ],
    "full_name": "Jaren Kanak",
@@ -5546,23 +5376,6 @@
    "practice_participation": null,
    "status": "Inactive",
    "team": "DAL"
-  },
-  {
-   "fantasy_positions": [
-    "LB"
-   ],
-   "full_name": "Kendal Daniels",
-   "gsis_id": null,
-   "injury_body_part": "Achilles",
-   "injury_notes": null,
-   "injury_start_date": null,
-   "injury_status": "Questionable",
-   "player_id": "13482",
-   "position": "LB",
-   "practice_description": null,
-   "practice_participation": null,
-   "status": "Active",
-   "team": "ATL"
   },
   {
    "fantasy_positions": [
@@ -7284,23 +7097,6 @@
   },
   {
    "fantasy_positions": [
-    "RB"
-   ],
-   "full_name": "Alvin Kamara",
-   "gsis_id": "00-0033906",
-   "injury_body_part": "Illness",
-   "injury_notes": null,
-   "injury_start_date": null,
-   "injury_status": "Questionable",
-   "player_id": "4035",
-   "position": "RB",
-   "practice_description": null,
-   "practice_participation": null,
-   "status": "Active",
-   "team": "NO"
-  },
-  {
-   "fantasy_positions": [
     "TE"
    ],
    "full_name": "Mo Alie-Cox",
@@ -7464,7 +7260,7 @@
    "injury_body_part": "Elbow",
    "injury_notes": null,
    "injury_start_date": null,
-   "injury_status": "Questionable",
+   "injury_status": "IR",
    "player_id": "4135",
    "position": "DE",
    "practice_description": null,
@@ -7951,23 +7747,6 @@
   },
   {
    "fantasy_positions": [
-    "DL"
-   ],
-   "full_name": "B.J. Hill",
-   "gsis_id": "00-0034800",
-   "injury_body_part": "Illness",
-   "injury_notes": null,
-   "injury_start_date": null,
-   "injury_status": "Questionable",
-   "player_id": "5020",
-   "position": "DT",
-   "practice_description": null,
-   "practice_participation": null,
-   "status": "Active",
-   "team": "CIN"
-  },
-  {
-   "fantasy_positions": [
     "TE"
    ],
    "full_name": "Dallas Goedert",
@@ -8096,7 +7875,7 @@
    "injury_body_part": "Ankle",
    "injury_notes": null,
    "injury_start_date": null,
-   "injury_status": "Questionable",
+   "injury_status": "Out",
    "player_id": "5067",
    "position": "DE",
    "practice_description": null,
@@ -9633,7 +9412,7 @@
    "injury_body_part": "Calf",
    "injury_notes": null,
    "injury_start_date": null,
-   "injury_status": "Questionable",
+   "injury_status": "Out",
    "player_id": "6221",
    "position": "OT",
    "practice_description": null,
@@ -10174,23 +9953,6 @@
   },
   {
    "fantasy_positions": [
-    "QB"
-   ],
-   "full_name": "Joe Burrow",
-   "gsis_id": null,
-   "injury_body_part": "Ribs",
-   "injury_notes": null,
-   "injury_start_date": null,
-   "injury_status": "Questionable",
-   "player_id": "6770",
-   "position": "QB",
-   "practice_description": null,
-   "practice_participation": null,
-   "status": "Active",
-   "team": "CIN"
-  },
-  {
-   "fantasy_positions": [
     "DB",
     "LB"
    ],
@@ -10206,40 +9968,6 @@
    "practice_participation": null,
    "status": "Inactive",
    "team": "CAR"
-  },
-  {
-   "fantasy_positions": [
-    "DL"
-   ],
-   "full_name": "Derrick Brown",
-   "gsis_id": null,
-   "injury_body_part": "Calf",
-   "injury_notes": null,
-   "injury_start_date": null,
-   "injury_status": "Questionable",
-   "player_id": "6784",
-   "position": "DT",
-   "practice_description": null,
-   "practice_participation": null,
-   "status": "Active",
-   "team": "CAR"
-  },
-  {
-   "fantasy_positions": [
-    "DB"
-   ],
-   "full_name": "C.J. Henderson",
-   "gsis_id": null,
-   "injury_body_part": "Knee",
-   "injury_notes": null,
-   "injury_start_date": null,
-   "injury_status": "Questionable",
-   "player_id": "6791",
-   "position": "CB",
-   "practice_description": null,
-   "practice_participation": null,
-   "status": "Active",
-   "team": "ATL"
   },
   {
    "fantasy_positions": [
@@ -10271,23 +9999,6 @@
    "injury_status": "Questionable",
    "player_id": "6800",
    "position": "LB",
-   "practice_description": null,
-   "practice_participation": null,
-   "status": "Active",
-   "team": "WAS"
-  },
-  {
-   "fantasy_positions": [
-    "WR"
-   ],
-   "full_name": "Brandon Aiyuk",
-   "gsis_id": null,
-   "injury_body_part": "Undisclosed",
-   "injury_notes": null,
-   "injury_start_date": null,
-   "injury_status": "Questionable",
-   "player_id": "6803",
-   "position": "WR",
    "practice_description": null,
    "practice_participation": null,
    "status": "Active",
@@ -10456,7 +10167,7 @@
    "injury_body_part": "Ankle",
    "injury_notes": null,
    "injury_start_date": null,
-   "injury_status": "Questionable",
+   "injury_status": "Out",
    "player_id": "6888",
    "position": "DB",
    "practice_description": null,
@@ -11345,7 +11056,7 @@
    "injury_body_part": "Concussion",
    "injury_notes": null,
    "injury_start_date": null,
-   "injury_status": "Questionable",
+   "injury_status": "Out",
    "player_id": "7523",
    "position": "QB",
    "practice_description": null,
@@ -11362,30 +11073,13 @@
    "injury_body_part": "Wrist",
    "injury_notes": null,
    "injury_start_date": null,
-   "injury_status": "Questionable",
+   "injury_status": "Out",
    "player_id": "7531",
    "position": "TE",
    "practice_description": null,
    "practice_participation": null,
    "status": "Active",
    "team": "CAR"
-  },
-  {
-   "fantasy_positions": [
-    "TE"
-   ],
-   "full_name": "Kyle Pitts Sr.",
-   "gsis_id": null,
-   "injury_body_part": "Foot",
-   "injury_notes": null,
-   "injury_start_date": null,
-   "injury_status": "Questionable",
-   "player_id": "7553",
-   "position": "TE",
-   "practice_description": null,
-   "practice_participation": null,
-   "status": "Active",
-   "team": "ATL"
   },
   {
    "fantasy_positions": [
@@ -11639,7 +11333,7 @@
    "injury_body_part": "Hamstring",
    "injury_notes": null,
    "injury_start_date": null,
-   "injury_status": "Questionable",
+   "injury_status": "Out",
    "player_id": "7647",
    "position": "LB",
    "practice_description": null,
@@ -11845,7 +11539,7 @@
    "injury_body_part": "Ankle",
    "injury_notes": null,
    "injury_start_date": null,
-   "injury_status": "Questionable",
+   "injury_status": "Out",
    "player_id": "7674",
    "position": "DE",
    "practice_description": null,
@@ -12862,23 +12556,6 @@
   },
   {
    "fantasy_positions": [
-    "DB"
-   ],
-   "full_name": "Trent McDuffie",
-   "gsis_id": null,
-   "injury_body_part": "Ankle",
-   "injury_notes": null,
-   "injury_start_date": null,
-   "injury_status": "Questionable",
-   "player_id": "8364",
-   "position": "DB",
-   "practice_description": null,
-   "practice_participation": null,
-   "status": "Active",
-   "team": "LAR"
-  },
-  {
-   "fantasy_positions": [
     "DL"
    ],
    "full_name": "DeAngelo Malone",
@@ -12964,23 +12641,6 @@
   },
   {
    "fantasy_positions": [
-    "DL"
-   ],
-   "full_name": "Cameron Thomas",
-   "gsis_id": null,
-   "injury_body_part": "Groin",
-   "injury_notes": null,
-   "injury_start_date": null,
-   "injury_status": "Questionable",
-   "player_id": "8383",
-   "position": "DL",
-   "practice_description": null,
-   "practice_participation": null,
-   "status": "Active",
-   "team": "ATL"
-  },
-  {
-   "fantasy_positions": [
     "DB"
    ],
    "full_name": "Damarri Mathis",
@@ -13039,7 +12699,7 @@
    "injury_body_part": "Shin",
    "injury_notes": null,
    "injury_start_date": null,
-   "injury_status": "Questionable",
+   "injury_status": "Out",
    "player_id": "8390",
    "position": "DB",
    "practice_description": null,
@@ -13273,7 +12933,7 @@
    "injury_body_part": "Knee",
    "injury_notes": null,
    "injury_start_date": null,
-   "injury_status": "Questionable",
+   "injury_status": "Out",
    "player_id": "8489",
    "position": "TE",
    "practice_description": null,
