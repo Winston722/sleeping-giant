@@ -60,7 +60,6 @@
     "12490",
     "12492",
     "12495",
-    "12499",
     "12501",
     "12502",
     "12504",
@@ -650,12 +649,6 @@
       "gsis_id": null,
       "name": "Ollie Gordon II",
       "position": "RB"
-    },
-    {
-      "id": "12499",
-      "gsis_id": null,
-      "name": "Elic Ayomanor",
-      "position": "WR"
     },
     {
       "id": "12501",
