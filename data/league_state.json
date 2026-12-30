@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-29",
+  "as_of": "2026-12-30",
   "id_type": "sleeper",
   "num_teams": 8,
   "rostered_player_ids": [
@@ -19,6 +19,7 @@
     "10927",
     "10936",
     "10940",
+    "11050",
     "11435",
     "11559",
     "11560",
@@ -60,7 +61,6 @@
     "12490",
     "12492",
     "12495",
-    "12499",
     "12501",
     "12502",
     "12504",
@@ -88,7 +88,6 @@
     "12574",
     "12578",
     "12597",
-    "12605",
     "12617",
     "12622",
     "12646",
@@ -406,6 +405,12 @@
       "position": "LB"
     },
     {
+      "id": "11050",
+      "gsis_id": null,
+      "name": "DeMarcco Hellams",
+      "position": "DB"
+    },
+    {
       "id": "11435",
       "gsis_id": null,
       "name": "Emanuel Wilson",
@@ -652,12 +657,6 @@
       "position": "RB"
     },
     {
-      "id": "12499",
-      "gsis_id": null,
-      "name": "Elic Ayomanor",
-      "position": "WR"
-    },
-    {
       "id": "12501",
       "gsis_id": null,
       "name": "Matthew Golden",
@@ -817,12 +816,6 @@
       "id": "12597",
       "gsis_id": null,
       "name": "Nick Emmanwori",
-      "position": "DB"
-    },
-    {
-      "id": "12605",
-      "gsis_id": null,
-      "name": "Jacob Parrish",
       "position": "DB"
     },
     {
