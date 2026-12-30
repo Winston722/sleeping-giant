@@ -27,6 +27,7 @@ data/raw/            verbatim Sleeper responses, committed so history is diffabl
   injuries/<date>.json every NFL player Sleeper lists with an injury status (body part,
                        notes such as "Surgery" or "Knee - ACL", practice participation),
                        one dated snapshot per sync: Sleeper keeps no history of these
+data/seasons/<season>/ a finished season, saved once when it ends (see below)
 data/league_state.json DAVE's input contract: a flat list of rostered player IDs
 ```
 
@@ -44,6 +45,29 @@ data/league_state.json DAVE's input contract: a flat list of rostered player IDs
 DAVE translates the Sleeper IDs itself and derives the free-agent pool by
 subtraction, turning replacement level from an assumption into the real question:
 *if I drop someone, who can I actually add?*
+
+## When the season ends: the finished season and the renewed league (`seasons.py`)
+
+Sleeper makes a new league, with a new ID, when the commissioner renews; `previous_league_id` points back at the old
+one. Trading reopens there, and moves made in the old league after its final are lost.
+
+- **The finished season is kept.** The first capture after the final saves the league, users, rosters, every week's
+  matchups, brackets, transactions, traded picks and drafts to `data/seasons/<season>/`. Later captures never write
+  over it. They name any week a stat correction changed; `python sync.py season --replace` takes it, after the renewal
+  too. `python sync.py season` saves it by hand once every week is scored.
+- **A capture never loses weeks.** When Sleeper's own season turns or its week starts again, the weeks already in
+  `data/raw/matchups.json` stay.
+- **Every capture looks for a league that follows ours** (one more request, from December, when Sleeper opens the next
+  season). Once our season is over and one exists, the capture stops and says to run:
+
+```bash
+python sync.py renew    # checks the finished season and the new league, lists what changed, switches config.json
+python sync.py          # then captures the new league
+```
+
+`renew` refuses while a manager of the old league holds no team in the new one or a team holds no players (`--anyway`
+when that is meant), and while Sleeper's results differ from the saved season's (a stat correction: `season --replace`
+first). It keeps the old ID in `config.json`'s `previous_league_ids`.
 
 ## Sleeper's weekly projections (`python sync.py projections`)
 

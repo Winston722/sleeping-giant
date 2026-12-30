@@ -9,6 +9,10 @@ output:
   data/league_state.json   the compact contract DAVE consumes (a flat list of
                            rostered player IDs, plus team count)
 
+And once a season is over, that season whole, in data/seasons/<season>/, before
+the commissioner renews the league into a new one with a new id (`seasons.py`,
+2026-12-26): `python sync.py renew` switches config.json to it.
+
 THIS REPOSITORY IS THE CANONICAL SLEEPER ACQUISITION (owner decision,
 2026-09-03) until the DAVE / sleeping-giant split switches it: dave-ledger now
 carries a connector that writes these same files (`dave_ledger.v5.acquire.
@@ -257,6 +261,9 @@ def main() -> None:
     winners_bracket = _get(f"league/{league_id}/winners_bracket") or []
     losers_bracket = _get(f"league/{league_id}/losers_bracket") or []
     print(f"  brackets: {len(winners_bracket)} winners' games, {len(losers_bracket)} losers' games")
+    # the season's end (2026-12-26): a finished season is saved to data/seasons/, and a renewed league stops the capture
+    import seasons
+    seasons.after_the_final(league, users, state or {}, winners_bracket)
 
     # The player dictionary is ~5MB and carries each player's gsis_id — the reliable
     # way to resolve brand-new rookies. Gitignored (not committed), fetched fresh.
@@ -276,6 +283,11 @@ def main() -> None:
         rows = _get(f"league/{league_id}/matchups/{week}") or []
         if rows:
             matchups[str(week)] = rows
+    matchups = seasons.keep_weeks(matchups, league)
+    for what in seasons.corrected(seasons.saved(league_id), {"matchups": matchups, "winners_bracket": winners_bracket,
+                                                             "losers_bracket": losers_bracket}):
+        print(f"  NOTE: Sleeper has changed {what} since the season was saved (a stat correction): `python sync.py "
+              "season --replace` takes it")
     print(f"  {len(matchups)} weeks of matchups"
           f"{' (preseason: none yet)' if not matchups else ''}")
 
@@ -340,6 +352,9 @@ if __name__ == "__main__":
     if sys.argv[1:2] == ["projections"]:       # Sleeper's weekly projections for DAVE's lineup study (projections.py)
         from projections import main as projections_main
         sys.exit(projections_main(sys.argv[2:]))
+    if sys.argv[1:2] in (["season"], ["renew"]):    # a finished season saved by hand; the renewed league (seasons.py)
+        from seasons import main as seasons_main
+        sys.exit(seasons_main(sys.argv[1:]))
     try:
         main()
     except Exception as e:  # noqa: BLE001 - surface a clean failure to the CI log
