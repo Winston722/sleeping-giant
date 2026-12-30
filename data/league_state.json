@@ -19,6 +19,7 @@
     "10927",
     "10936",
     "10940",
+    "11050",
     "11435",
     "11559",
     "11560",
@@ -87,7 +88,6 @@
     "12574",
     "12578",
     "12597",
-    "12605",
     "12617",
     "12622",
     "12646",
@@ -403,6 +403,12 @@
       "gsis_id": null,
       "name": "Nick Herbig",
       "position": "LB"
+    },
+    {
+      "id": "11050",
+      "gsis_id": null,
+      "name": "DeMarcco Hellams",
+      "position": "DB"
     },
     {
       "id": "11435",
@@ -810,12 +816,6 @@
       "id": "12597",
       "gsis_id": null,
       "name": "Nick Emmanwori",
-      "position": "DB"
-    },
-    {
-      "id": "12605",
-      "gsis_id": null,
-      "name": "Jacob Parrish",
       "position": "DB"
     },
     {
