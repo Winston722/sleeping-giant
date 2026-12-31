@@ -30,7 +30,6 @@
     "11583",
     "11584",
     "11586",
-    "11593",
     "11604",
     "11620",
     "11624",
@@ -170,6 +169,7 @@
     "3163",
     "3172",
     "3198",
+    "3214",
     "3294",
     "3973",
     "4034",
@@ -469,12 +469,6 @@
       "gsis_id": null,
       "name": "Blake Corum",
       "position": "RB"
-    },
-    {
-      "id": "11593",
-      "gsis_id": null,
-      "name": "Brevyn Spann-Ford",
-      "position": "TE"
     },
     {
       "id": "11604",
@@ -1311,6 +1305,12 @@
       "position": "RB"
     },
     {
+      "id": "3214",
+      "gsis_id": "00-0033090",
+      "name": "Hunter Henry",
+      "position": "TE"
+    },
+    {
       "id": "3294",
       "gsis_id": "00-0033077",
       "name": "Dak Prescott",
@@ -2127,5 +2127,5 @@
       "position": "WR"
     }
   ],
-  "_gsis_resolved": 61
+  "_gsis_resolved": 62
 }
