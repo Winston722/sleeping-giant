@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-30",
+  "as_of": "2026-12-31",
   "id_type": "sleeper",
   "num_teams": 8,
   "rostered_player_ids": [
@@ -30,6 +30,7 @@
     "11583",
     "11584",
     "11586",
+    "11593",
     "11604",
     "11620",
     "11624",
@@ -171,7 +172,6 @@
     "3198",
     "3294",
     "3973",
-    "4018",
     "4034",
     "4035",
     "4037",
@@ -469,6 +469,12 @@
       "gsis_id": null,
       "name": "Blake Corum",
       "position": "RB"
+    },
+    {
+      "id": "11593",
+      "gsis_id": null,
+      "name": "Brevyn Spann-Ford",
+      "position": "TE"
     },
     {
       "id": "11604",
@@ -1317,12 +1323,6 @@
       "position": "DE"
     },
     {
-      "id": "4018",
-      "gsis_id": "00-0033897",
-      "name": "Joe Mixon",
-      "position": "RB"
-    },
-    {
       "id": "4034",
       "gsis_id": "00-0033280",
       "name": "Christian McCaffrey",
@@ -2127,5 +2127,5 @@
       "position": "WR"
     }
   ],
-  "_gsis_resolved": 62
+  "_gsis_resolved": 61
 }
