@@ -646,7 +646,7 @@
     "years_exp": 2
   },
   "11669": {
-    "age": 25,
+    "age": 26,
     "birth_date": "2000-12-31",
     "fantasy_positions": [
       "DL"
@@ -931,6 +931,22 @@
     "position": "RB",
     "status": "Active",
     "team": "MIA",
+    "years_exp": 1
+  },
+  "12498": {
+    "age": 22,
+    "birth_date": "2004-05-08",
+    "fantasy_positions": [
+      "TE"
+    ],
+    "first_name": "Mason",
+    "full_name": "Mason Taylor",
+    "gsis_id": null,
+    "last_name": "Taylor",
+    "player_id": "12498",
+    "position": "TE",
+    "status": "Active",
+    "team": "NYJ",
     "years_exp": 1
   },
   "12501": {
@@ -1254,6 +1270,22 @@
     "team": "HOU",
     "years_exp": 1
   },
+  "12540": {
+    "age": 25,
+    "birth_date": "2001-12-14",
+    "fantasy_positions": [
+      "WR"
+    ],
+    "first_name": "Chimere",
+    "full_name": "Chimere Dike",
+    "gsis_id": null,
+    "last_name": "Dike",
+    "player_id": "12540",
+    "position": "WR",
+    "status": "Inactive",
+    "team": "TEN",
+    "years_exp": 1
+  },
   "12545": {
     "age": 27,
     "birth_date": "1999-09-28",
@@ -1266,7 +1298,7 @@
     "last_name": "Shough",
     "player_id": "12545",
     "position": "QB",
-    "status": "Active",
+    "status": "Inactive",
     "team": "NO",
     "years_exp": 1
   },
@@ -1385,22 +1417,6 @@
     "team": "CIN",
     "years_exp": 1
   },
-  "12622": {
-    "age": 24,
-    "birth_date": "2002-09-23",
-    "fantasy_positions": [
-      "DB"
-    ],
-    "first_name": "Nohl",
-    "full_name": "Nohl Williams",
-    "gsis_id": null,
-    "last_name": "Williams",
-    "player_id": "12622",
-    "position": "CB",
-    "status": "Active",
-    "team": "KC",
-    "years_exp": 1
-  },
   "12646": {
     "age": 24,
     "birth_date": "2002-10-23",
@@ -1415,6 +1431,22 @@
     "position": "LB",
     "status": "Active",
     "team": "CIN",
+    "years_exp": 1
+  },
+  "12718": {
+    "age": 24,
+    "birth_date": "2002-10-24",
+    "fantasy_positions": [
+      "WR"
+    ],
+    "first_name": "Konata",
+    "full_name": "Konata Mumpfield",
+    "gsis_id": null,
+    "last_name": "Mumpfield",
+    "player_id": "12718",
+    "position": "WR",
+    "status": "Active",
+    "team": "LAR",
     "years_exp": 1
   },
   "12978": {
@@ -2670,6 +2702,22 @@
     "team": "BAL",
     "years_exp": 10
   },
+  "3214": {
+    "age": 32,
+    "birth_date": "1994-12-07",
+    "fantasy_positions": [
+      "TE"
+    ],
+    "first_name": "Hunter",
+    "full_name": "Hunter Henry",
+    "gsis_id": "00-0033090",
+    "last_name": "Henry",
+    "player_id": "3214",
+    "position": "TE",
+    "status": "Active",
+    "team": "NE",
+    "years_exp": 10
+  },
   "3294": {
     "age": 33,
     "birth_date": "1993-07-29",
@@ -2700,22 +2748,6 @@
     "position": "DE",
     "status": "Active",
     "team": "LAR",
-    "years_exp": 9
-  },
-  "4018": {
-    "age": 30,
-    "birth_date": "1996-07-24",
-    "fantasy_positions": [
-      "RB"
-    ],
-    "first_name": "Joe",
-    "full_name": "Joe Mixon",
-    "gsis_id": "00-0033897",
-    "last_name": "Mixon",
-    "player_id": "4018",
-    "position": "RB",
-    "status": "Active",
-    "team": "SEA",
     "years_exp": 9
   },
   "4034": {
@@ -4647,22 +4679,6 @@
     "position": "QB",
     "status": "Active",
     "team": "CAR",
-    "years_exp": 3
-  },
-  "9229": {
-    "age": 24,
-    "birth_date": "2002-05-22",
-    "fantasy_positions": [
-      "QB"
-    ],
-    "first_name": "Anthony",
-    "full_name": "Anthony Richardson Sr.",
-    "gsis_id": null,
-    "last_name": "Richardson Sr.",
-    "player_id": "9229",
-    "position": "QB",
-    "status": "Active",
-    "team": "IND",
     "years_exp": 3
   },
   "9480": {

@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-30",
+  "as_of": "2027-01-01",
   "id_type": "sleeper",
   "num_teams": 8,
   "rostered_player_ids": [
@@ -61,6 +61,7 @@
     "12490",
     "12492",
     "12495",
+    "12498",
     "12501",
     "12502",
     "12504",
@@ -81,6 +82,7 @@
     "12533",
     "12534",
     "12536",
+    "12540",
     "12545",
     "12556",
     "12562",
@@ -89,8 +91,8 @@
     "12578",
     "12597",
     "12617",
-    "12622",
     "12646",
+    "12718",
     "12978",
     "13269",
     "13272",
@@ -169,9 +171,9 @@
     "3163",
     "3172",
     "3198",
+    "3214",
     "3294",
     "3973",
-    "4018",
     "4034",
     "4035",
     "4037",
@@ -292,7 +294,6 @@
     "9225",
     "9226",
     "9228",
-    "9229",
     "9480",
     "9484",
     "9487",
@@ -657,6 +658,12 @@
       "position": "RB"
     },
     {
+      "id": "12498",
+      "gsis_id": null,
+      "name": "Mason Taylor",
+      "position": "TE"
+    },
+    {
       "id": "12501",
       "gsis_id": null,
       "name": "Matthew Golden",
@@ -777,6 +784,12 @@
       "position": "WR"
     },
     {
+      "id": "12540",
+      "gsis_id": null,
+      "name": "Chimere Dike",
+      "position": "WR"
+    },
+    {
       "id": "12545",
       "gsis_id": null,
       "name": "Tyler Shough",
@@ -825,16 +838,16 @@
       "position": "LB"
     },
     {
-      "id": "12622",
-      "gsis_id": null,
-      "name": "Nohl Williams",
-      "position": "CB"
-    },
-    {
       "id": "12646",
       "gsis_id": null,
       "name": "Barrett Carter",
       "position": "LB"
+    },
+    {
+      "id": "12718",
+      "gsis_id": null,
+      "name": "Konata Mumpfield",
+      "position": "WR"
     },
     {
       "id": "12978",
@@ -1305,6 +1318,12 @@
       "position": "RB"
     },
     {
+      "id": "3214",
+      "gsis_id": "00-0033090",
+      "name": "Hunter Henry",
+      "position": "TE"
+    },
+    {
       "id": "3294",
       "gsis_id": "00-0033077",
       "name": "Dak Prescott",
@@ -1315,12 +1334,6 @@
       "gsis_id": "00-0033868",
       "name": "Myles Garrett",
       "position": "DE"
-    },
-    {
-      "id": "4018",
-      "gsis_id": "00-0033897",
-      "name": "Joe Mixon",
-      "position": "RB"
     },
     {
       "id": "4034",
@@ -2040,12 +2053,6 @@
       "id": "9228",
       "gsis_id": null,
       "name": "Bryce Young",
-      "position": "QB"
-    },
-    {
-      "id": "9229",
-      "gsis_id": null,
-      "name": "Anthony Richardson Sr.",
       "position": "QB"
     },
     {
